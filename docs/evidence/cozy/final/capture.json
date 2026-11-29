@@ -1,0 +1,183 @@
+{
+  "errors": [],
+  "video": {
+    "audio": true,
+    "fps": 20,
+    "source": "actual CDP composited browser + live WebAudio",
+    "path": "docs/evidence/cozy/final/real-controls-music.webm"
+  },
+  "bundle": "/thehousebythesea/assets/index-Cqrkjwan.js",
+  "state": {
+    "schemaVersion": 2,
+    "worldVersion": "pixel-first-voyage-v2",
+    "wallet": 25,
+    "inventory": {
+      "sardine": 0,
+      "bream": 0
+    },
+    "delivery": "available",
+    "discoveries": [
+      "havenport"
+    ],
+    "story": {
+      "metMira": false,
+      "outingInvited": false,
+      "outingVisitedSaltglass": false,
+      "outingComplete": false,
+      "homeSeen": false,
+      "prologueSeen": true
+    },
+    "player": {
+      "x": -44.33669689820018,
+      "z": 91.77542987580661,
+      "heading": 1.8925468811942308,
+      "mode": "walk",
+      "island": "havenport"
+    },
+    "boat": {
+      "x": 63,
+      "z": 0,
+      "heading": 0,
+      "docked": "havenport"
+    },
+    "settings": {
+      "muted": false,
+      "volume": 0.35,
+      "music": 0.7,
+      "ambience": 0.35,
+      "sfx": 0.55,
+      "reducedMotion": false,
+      "instantText": false
+    },
+    "cozy": {
+      "version": 1,
+      "errands": {
+        "beacon": "available",
+        "tideNotes": "available",
+        "marketOrder": "available"
+      },
+      "sights": [],
+      "tideSurvey": [],
+      "miraReflection": false
+    }
+  },
+  "metrics": {
+    "renderer": "WebGL",
+    "frames": 1200,
+    "sampleKind": "raw render callback interval",
+    "p50": 16.69999998807907,
+    "p95": 16.80000001192093,
+    "stallsOver50ms": 2,
+    "assets": 554,
+    "viewport": [
+      640,
+      360
+    ],
+    "scene": "first-voyage",
+    "zoom": 1,
+    "companionReady": true,
+    "loadBytes": 2790360,
+    "heap": 28955455,
+    "npcs": [
+      {
+        "id": "ellis",
+        "x": 44,
+        "z": 3,
+        "walking": false
+      },
+      {
+        "id": "mira",
+        "x": 35,
+        "z": -12,
+        "walking": false
+      },
+      {
+        "id": "seller",
+        "x": 25,
+        "z": 18,
+        "walking": false
+      },
+      {
+        "id": "nessa",
+        "x": 43.58357953028726,
+        "z": -337.83284093942603,
+        "walking": true
+      }
+    ],
+    "audio": {
+      "rms": 0.00888463964334215,
+      "musicRms": 0.025103464911880233,
+      "musicLooping": true,
+      "musicTime": 83.872,
+      "musicPosition": 83.872,
+      "gains": {
+        "master": 0.35006436705589294,
+        "music": 0.6998712420463562,
+        "ambience": 0.08751609176397324,
+        "sfx": 0.22003218531608582
+      },
+      "state": "running",
+      "track": "havenport",
+      "target": "havenport",
+      "status": "Music follows the coast",
+      "error": null,
+      "voices": 1,
+      "decodedTracks": 2,
+      "retryAfter": null,
+      "loopSeconds": 96,
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      }
+    },
+    "screenActors": [
+      {
+        "x": 331,
+        "y": 202,
+        "width": 24,
+        "height": 39
+      },
+      {
+        "x": 1039,
+        "y": 201,
+        "width": 24,
+        "height": 39
+      },
+      {
+        "x": 1063,
+        "y": 153,
+        "width": 24,
+        "height": 39
+      },
+      {
+        "x": 903,
+        "y": 193,
+        "width": 24,
+        "height": 39
+      },
+      {
+        "x": 2401,
+        "y": -481,
+        "width": 24,
+        "height": 39
+      }
+    ],
+    "locomotion": {
+      "phase": "idle",
+      "speed": 0,
+      "distance": 384.8154010275078,
+      "direction": "s",
+      "velocity": [
+        0,
+        0
+      ]
+    },
+    "gangway": null,
+    "elevation": 0
+  }
+}

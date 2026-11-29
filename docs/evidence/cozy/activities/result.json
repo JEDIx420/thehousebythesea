@@ -1,0 +1,70 @@
+{
+  "errors": [],
+  "final": {
+    "schemaVersion": 2,
+    "worldVersion": "pixel-first-voyage-v2",
+    "wallet": 310,
+    "inventory": {
+      "sardine": 0,
+      "bream": 0
+    },
+    "delivery": "complete",
+    "discoveries": [
+      "havenport",
+      "saltglass-bay"
+    ],
+    "story": {
+      "metMira": true,
+      "outingInvited": false,
+      "outingVisitedSaltglass": true,
+      "outingComplete": true,
+      "homeSeen": true,
+      "prologueSeen": true
+    },
+    "player": {
+      "x": 36.14052375632663,
+      "z": -12.880631328475957,
+      "heading": -2.3561944901927485,
+      "mode": "walk",
+      "island": "havenport"
+    },
+    "boat": {
+      "x": 63,
+      "z": 0,
+      "heading": 0,
+      "docked": "havenport"
+    },
+    "settings": {
+      "muted": false,
+      "volume": 0.35,
+      "music": 0.7,
+      "ambience": 0.35,
+      "sfx": 0.55,
+      "reducedMotion": false,
+      "instantText": false
+    },
+    "cozy": {
+      "version": 1,
+      "errands": {
+        "beacon": "complete",
+        "tideNotes": "complete",
+        "marketOrder": "complete"
+      },
+      "sights": [
+        "beacon",
+        "rose-garden",
+        "driftwood-beach",
+        "tide-pools",
+        "shell-arch",
+        "quiet-cove",
+        "quiet-shore"
+      ],
+      "tideSurvey": [
+        "tide-pools",
+        "shell-arch"
+      ],
+      "miraReflection": true
+    }
+  },
+  "bundle": "/thehousebythesea/assets/index-Cqrkjwan.js"
+}

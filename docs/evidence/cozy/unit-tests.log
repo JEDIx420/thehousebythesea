@@ -1,0 +1,13 @@
+
+> thehousebythesea-pixel@0.2.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /Users/vincyvincent/3dfun/thehousebythesea-pixel
+
+
+ Test Files  9 passed (9)
+      Tests  73 passed (73)
+   Start at  16:50:58
+   Duration  3.63s (tests 74%, import 13%, transform 11%, worker 2%)
+
