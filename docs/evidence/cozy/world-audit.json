@@ -1,0 +1,132 @@
+{
+  "baselineRef": "a5f85695ed76535fe46f791ec2b15d2a18531e61",
+  "worldJsonSha256": "f9985d15351ec620141a2b134356fa09d837d94076eed38957d43749ff31c858",
+  "currentHead": "a5f85695ed76535fe46f791ec2b15d2a18531e61",
+  "note": "Working-tree world data; baseline immutable. No random seed. Logical square units; radius0.7; cell0.25; BFS0.5.",
+  "islands": [
+    {
+      "id": "havenport",
+      "before": {
+        "bounds": [
+          -103,
+          59,
+          -113,
+          82
+        ],
+        "firstCenter": [
+          -102.875,
+          -112.875
+        ],
+        "cells": 324635,
+        "area": 20289.6875
+      },
+      "after": {
+        "bounds": [
+          -130,
+          59,
+          -113,
+          112
+        ],
+        "firstCenter": [
+          -129.875,
+          -112.875
+        ],
+        "cells": 421831,
+        "area": 26364.4375
+      },
+      "ratio": 1.299400865587506,
+      "reachableHalfUnitCells": 105423,
+      "targets": [
+        {
+          "id": "ellis",
+          "height": 0,
+          "distance": 0
+        },
+        {
+          "id": "mira",
+          "height": 0,
+          "distance": 0
+        },
+        {
+          "id": "seller",
+          "height": 0,
+          "distance": 0
+        },
+        {
+          "id": "home",
+          "height": 0,
+          "distance": 0
+        }
+      ],
+      "levels": [
+        {
+          "id": "lighthouse-meadow",
+          "height": 24,
+          "reachableCells": 14862
+        }
+      ],
+      "paths": {
+        "samples": 9391,
+        "blocked": []
+      },
+      "berthClear": true
+    },
+    {
+      "id": "saltglass-bay",
+      "before": {
+        "bounds": [
+          -76,
+          59,
+          -84,
+          49
+        ],
+        "firstCenter": [
+          -75.875,
+          -83.875
+        ],
+        "cells": 174381,
+        "area": 10898.8125
+      },
+      "after": {
+        "bounds": [
+          -100,
+          59,
+          -84,
+          74
+        ],
+        "firstCenter": [
+          -99.875,
+          -83.875
+        ],
+        "cells": 230766,
+        "area": 14422.875
+      },
+      "ratio": 1.3233437129045023,
+      "reachableHalfUnitCells": 57682,
+      "targets": [
+        {
+          "id": "nessa",
+          "height": 0,
+          "distance": 0
+        },
+        {
+          "id": "arch",
+          "height": 28,
+          "distance": 0
+        }
+      ],
+      "levels": [
+        {
+          "id": "shell-cliffs",
+          "height": 28,
+          "reachableCells": 8249
+        }
+      ],
+      "paths": {
+        "samples": 5394,
+        "blocked": []
+      },
+      "berthClear": true
+    }
+  ]
+}

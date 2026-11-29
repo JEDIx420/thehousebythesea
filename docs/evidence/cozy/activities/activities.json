@@ -1,0 +1,1464 @@
+{
+  "01-lighthouse": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 70,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "active",
+      "discoveries": [
+        "havenport"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": true,
+        "outingVisitedSaltglass": false,
+        "outingComplete": false,
+        "homeSeen": false,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": -41.72033752399208,
+        "z": -81.64349620320168,
+        "heading": -0.32175055439610295,
+        "mode": "walk",
+        "island": "havenport"
+      },
+      "boat": {
+        "x": 63,
+        "z": 0,
+        "heading": 0,
+        "docked": "havenport"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "available",
+          "marketOrder": "available"
+        },
+        "sights": [
+          "beacon"
+        ],
+        "tideSurvey": [],
+        "miraReflection": false
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 18.19999998807907,
+      "stallsOver50ms": 1,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 2021632,
+      "heap": 18963839,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 44,
+          "z": 3,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 64.6,
+          "z": -5,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 25,
+          "z": 18,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 44,
+          "z": -337,
+          "walking": false
+        }
+      ],
+      "audio": {
+        "rms": 0.014523118120247158,
+        "musicRms": 0.037736999445360554,
+        "musicLooping": true,
+        "musicTime": 36.986666666666665,
+        "musicPosition": 36.986666666666665,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.6242525577545166,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "havenport",
+        "target": "havenport",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 1,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 331,
+          "y": 198,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 449,
+          "y": 585,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 335,
+          "y": 563,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 199,
+          "y": 555,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1695,
+          "y": -117,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 145.2379063419831,
+        "direction": "n",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 24
+    }
+  },
+  "02-rose-garden": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 70,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "active",
+      "discoveries": [
+        "havenport"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": true,
+        "outingVisitedSaltglass": false,
+        "outingComplete": false,
+        "homeSeen": false,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": -83.68932527694282,
+        "z": 65.6517040058612,
+        "heading": 2.819842099193151,
+        "mode": "walk",
+        "island": "havenport"
+      },
+      "boat": {
+        "x": 63,
+        "z": 0,
+        "heading": 0,
+        "docked": "havenport"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "available",
+          "marketOrder": "available"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden"
+        ],
+        "tideSurvey": [],
+        "miraReflection": false
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 18.30000001192093,
+      "stallsOver50ms": 1,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 2021932,
+      "heap": 17652989,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 41,
+          "z": 2,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 64.6,
+          "z": -5,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 23,
+          "z": 18,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 42,
+          "z": -338,
+          "walking": false
+        }
+      ],
+      "audio": {
+        "rms": 0.018951560742889426,
+        "musicRms": 0.05417855615290806,
+        "musicLooping": true,
+        "musicTime": 75.69066666666667,
+        "musicPosition": 75.69066666666667,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.6998712420463562,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "havenport",
+        "target": "havenport",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 1,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 326,
+          "y": 202,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1201,
+          "y": 354,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1079,
+          "y": 324,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 943,
+          "y": 320,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 2443,
+          "y": -354,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 321.86231929607186,
+        "direction": "w",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 0
+    }
+  },
+  "03-driftwood-beach": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 70,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "active",
+      "discoveries": [
+        "havenport"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": true,
+        "outingVisitedSaltglass": false,
+        "outingComplete": false,
+        "homeSeen": false,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": -44.24485016796327,
+        "z": 91.91049374134599,
+        "heading": 2.356194490192345,
+        "mode": "walk",
+        "island": "havenport"
+      },
+      "boat": {
+        "x": 63,
+        "z": 0,
+        "heading": 0,
+        "docked": "havenport"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "available",
+          "marketOrder": "available"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden",
+          "driftwood-beach"
+        ],
+        "tideSurvey": [],
+        "miraReflection": false
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 18.299999952316284,
+      "stallsOver50ms": 1,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 2021932,
+      "heap": 16805607,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 44,
+          "z": 3,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 64.6,
+          "z": -5,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 25,
+          "z": 18,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 43.07042607898534,
+          "z": -338.8591478420294,
+          "walking": true
+        }
+      ],
+      "audio": {
+        "rms": 0.016719777064924016,
+        "musicRms": 0.048175853056500836,
+        "musicLooping": true,
+        "musicTime": 85.152,
+        "musicPosition": 85.152,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.6998712420463562,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "havenport",
+        "target": "havenport",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 1,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 330,
+          "y": 201,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1153,
+          "y": 222,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1039,
+          "y": 200,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 903,
+          "y": 192,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 2403,
+          "y": -486,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 370.2591490873205,
+        "direction": "s",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 0
+    }
+  },
+  "04-tide-pools": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 250,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "complete",
+      "discoveries": [
+        "havenport",
+        "saltglass-bay"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": true,
+        "outingVisitedSaltglass": true,
+        "outingComplete": false,
+        "homeSeen": false,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": 22.121791182937642,
+        "z": -304.6846246619869,
+        "heading": -2.3561944901911382,
+        "mode": "walk",
+        "island": "saltglass-bay"
+      },
+      "boat": {
+        "x": 63,
+        "z": -340,
+        "heading": 0,
+        "docked": "saltglass-bay"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "active",
+          "marketOrder": "complete"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden",
+          "driftwood-beach",
+          "tide-pools"
+        ],
+        "tideSurvey": [
+          "tide-pools"
+        ],
+        "miraReflection": false
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 16.80000001192093,
+      "stallsOver50ms": 2,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 4423719,
+      "heap": 20729239,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 41,
+          "z": 2,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 64.6,
+          "z": -5,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 24,
+          "z": 21,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 44,
+          "z": -337,
+          "walking": false
+        }
+      ],
+      "audio": {
+        "rms": 0.012423992458367058,
+        "musicRms": 0.035587516696066274,
+        "musicLooping": true,
+        "musicTime": 16.805333333333323,
+        "musicPosition": 16.805333333333323,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.6874171495437622,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "saltglass",
+        "target": "saltglass",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 2,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 325,
+          "y": 202,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 656,
+          "y": 203,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": -826,
+          "y": 853,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": -970,
+          "y": 857,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 542,
+          "y": 181,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 687.4492342164798,
+        "direction": "w",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 0
+    }
+  },
+  "05-cliff-overlook": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 250,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "complete",
+      "discoveries": [
+        "havenport",
+        "saltglass-bay"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": true,
+        "outingVisitedSaltglass": true,
+        "outingComplete": false,
+        "homeSeen": false,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": -1.9427779442288986,
+        "z": -391.6056712538462,
+        "heading": 0.7853981633961373,
+        "mode": "walk",
+        "island": "saltglass-bay"
+      },
+      "boat": {
+        "x": 63,
+        "z": -340,
+        "heading": 0,
+        "docked": "saltglass-bay"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "active",
+          "marketOrder": "complete"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden",
+          "driftwood-beach",
+          "tide-pools",
+          "shell-arch"
+        ],
+        "tideSurvey": [
+          "tide-pools",
+          "shell-arch"
+        ],
+        "miraReflection": false
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 18.200000047683716,
+      "stallsOver50ms": 2,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 4423719,
+      "heap": 22869876,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 40,
+          "z": 1,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 64.6,
+          "z": -5,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 24.295641072871064,
+          "z": 20.11307678138677,
+          "walking": true
+        },
+        {
+          "id": "nessa",
+          "x": 43.33202590774099,
+          "z": -338.33594818451843,
+          "walking": true
+        }
+      ],
+      "audio": {
+        "rms": 0.01756354455402239,
+        "musicRms": 0.04966166141600238,
+        "musicLooping": true,
+        "musicTime": 38.17066666666665,
+        "musicPosition": 38.17066666666665,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.6809486746788025,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "saltglass",
+        "target": "saltglass",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 2,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 331,
+          "y": 198,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 410,
+          "y": 449,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": -1072,
+          "y": 1095,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": -1211,
+          "y": 1102,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 299,
+          "y": 423,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 789.959294921138,
+        "direction": "e",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 28
+    }
+  },
+  "06-quiet-cove": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 250,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "complete",
+      "discoveries": [
+        "havenport",
+        "saltglass-bay"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": true,
+        "outingVisitedSaltglass": true,
+        "outingComplete": false,
+        "homeSeen": false,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": -32.00419859699741,
+        "z": -324.59860654815867,
+        "heading": -2.356194490197207,
+        "mode": "walk",
+        "island": "saltglass-bay"
+      },
+      "boat": {
+        "x": 63,
+        "z": -340,
+        "heading": 0,
+        "docked": "saltglass-bay"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "active",
+          "marketOrder": "complete"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden",
+          "driftwood-beach",
+          "tide-pools",
+          "shell-arch",
+          "quiet-cove"
+        ],
+        "tideSurvey": [
+          "tide-pools",
+          "shell-arch"
+        ],
+        "miraReflection": false
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 17.80000001192093,
+      "stallsOver50ms": 2,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 4424019,
+      "heap": 21838041,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 44,
+          "z": 3,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 64.6,
+          "z": -5,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 25,
+          "z": 18,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 42,
+          "z": -338,
+          "walking": false
+        }
+      ],
+      "audio": {
+        "rms": 0.017205625047482714,
+        "musicRms": 0.05102431995899536,
+        "musicLooping": true,
+        "musicTime": 54.97066666666669,
+        "musicPosition": 54.97066666666669,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.6753324270248413,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "saltglass",
+        "target": "saltglass",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 2,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 325,
+          "y": 202,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 793,
+          "y": 351,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": -681,
+          "y": 1009,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": -817,
+          "y": 1001,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 675,
+          "y": 323,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 871.231382519855,
+        "direction": "w",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 0
+    }
+  },
+  "07-mira-next-page": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 310,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "complete",
+      "discoveries": [
+        "havenport",
+        "saltglass-bay"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": false,
+        "outingVisitedSaltglass": true,
+        "outingComplete": true,
+        "homeSeen": true,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": 36.14052375632663,
+        "z": -12.880631328475957,
+        "heading": -2.3561944901927485,
+        "mode": "walk",
+        "island": "havenport"
+      },
+      "boat": {
+        "x": 63,
+        "z": 0,
+        "heading": 0,
+        "docked": "havenport"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "complete",
+          "marketOrder": "complete"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden",
+          "driftwood-beach",
+          "tide-pools",
+          "shell-arch",
+          "quiet-cove",
+          "quiet-shore"
+        ],
+        "tideSurvey": [
+          "tide-pools",
+          "shell-arch"
+        ],
+        "miraReflection": true
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 17.400000035762787,
+      "stallsOver50ms": 3,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 5193589,
+      "heap": 18869691,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 41,
+          "z": 2,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 35,
+          "z": -12,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 24,
+          "z": 21,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 43,
+          "z": -339,
+          "walking": false
+        }
+      ],
+      "audio": {
+        "rms": 0.008123905704354123,
+        "musicRms": 0.021169189707277068,
+        "musicLooping": true,
+        "musicTime": 35.546666666666624,
+        "musicPosition": 35.546666666666624,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.448064386844635,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "havenport",
+        "target": "havenport",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 2,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 328,
+          "y": 202,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 288,
+          "y": 241,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 320,
+          "y": 201,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 144,
+          "y": 245,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1660,
+          "y": -437,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 1127.3738628464644,
+        "direction": "w",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 0
+    }
+  },
+  "08-notebook": {
+    "state": {
+      "schemaVersion": 2,
+      "worldVersion": "pixel-first-voyage-v2",
+      "wallet": 310,
+      "inventory": {
+        "sardine": 0,
+        "bream": 0
+      },
+      "delivery": "complete",
+      "discoveries": [
+        "havenport",
+        "saltglass-bay"
+      ],
+      "story": {
+        "metMira": true,
+        "outingInvited": false,
+        "outingVisitedSaltglass": true,
+        "outingComplete": true,
+        "homeSeen": true,
+        "prologueSeen": true
+      },
+      "player": {
+        "x": 36.14052375632663,
+        "z": -12.880631328475957,
+        "heading": -2.3561944901927485,
+        "mode": "walk",
+        "island": "havenport"
+      },
+      "boat": {
+        "x": 63,
+        "z": 0,
+        "heading": 0,
+        "docked": "havenport"
+      },
+      "settings": {
+        "muted": false,
+        "volume": 0.35,
+        "music": 0.7,
+        "ambience": 0.35,
+        "sfx": 0.55,
+        "reducedMotion": false,
+        "instantText": false
+      },
+      "cozy": {
+        "version": 1,
+        "errands": {
+          "beacon": "complete",
+          "tideNotes": "complete",
+          "marketOrder": "complete"
+        },
+        "sights": [
+          "beacon",
+          "rose-garden",
+          "driftwood-beach",
+          "tide-pools",
+          "shell-arch",
+          "quiet-cove",
+          "quiet-shore"
+        ],
+        "tideSurvey": [
+          "tide-pools",
+          "shell-arch"
+        ],
+        "miraReflection": true
+      }
+    },
+    "metrics": {
+      "renderer": "WebGL",
+      "frames": 1200,
+      "sampleKind": "raw render callback interval",
+      "p50": 16.69999998807907,
+      "p95": 17.5,
+      "stallsOver50ms": 3,
+      "assets": 554,
+      "viewport": [
+        640,
+        360
+      ],
+      "scene": "first-voyage",
+      "zoom": 1,
+      "companionReady": true,
+      "loadBytes": 5193589,
+      "heap": 21280459,
+      "npcs": [
+        {
+          "id": "ellis",
+          "x": 41,
+          "z": 2,
+          "walking": false
+        },
+        {
+          "id": "mira",
+          "x": 35,
+          "z": -12,
+          "walking": false
+        },
+        {
+          "id": "seller",
+          "x": 24,
+          "z": 21,
+          "walking": false
+        },
+        {
+          "id": "nessa",
+          "x": 43,
+          "z": -339,
+          "walking": false
+        }
+      ],
+      "audio": {
+        "rms": 0.006441093416303495,
+        "musicRms": 0.01736593095795634,
+        "musicLooping": true,
+        "musicTime": 35.78133333333329,
+        "musicPosition": 35.78133333333329,
+        "gains": {
+          "master": 0.35006436705589294,
+          "music": 0.4569381773471832,
+          "ambience": 0.08751609176397324,
+          "sfx": 0.22003218531608582
+        },
+        "state": "running",
+        "track": "havenport",
+        "target": "havenport",
+        "status": "Music follows the coast",
+        "error": null,
+        "voices": 1,
+        "decodedTracks": 2,
+        "retryAfter": null,
+        "loopSeconds": 96,
+        "settings": {
+          "muted": false,
+          "volume": 0.35,
+          "music": 0.7,
+          "ambience": 0.35,
+          "sfx": 0.55,
+          "reducedMotion": false,
+          "instantText": false
+        }
+      },
+      "screenActors": [
+        {
+          "x": 328,
+          "y": 202,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 288,
+          "y": 241,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 320,
+          "y": 201,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 144,
+          "y": 245,
+          "width": 24,
+          "height": 39
+        },
+        {
+          "x": 1660,
+          "y": -437,
+          "width": 24,
+          "height": 39
+        }
+      ],
+      "locomotion": {
+        "phase": "idle",
+        "speed": 0,
+        "distance": 1127.3738628464644,
+        "direction": "w",
+        "velocity": [
+          0,
+          0
+        ]
+      },
+      "gangway": null,
+      "elevation": 0
+    }
+  }
+}

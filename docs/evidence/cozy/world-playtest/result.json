@@ -1,0 +1,59 @@
+{
+  "errors": [],
+  "bundle": "/thehousebythesea/assets/index-Dnhdj808.js",
+  "final": {
+    "schemaVersion": 2,
+    "worldVersion": "pixel-first-voyage-v2",
+    "wallet": 25,
+    "inventory": {
+      "sardine": 0,
+      "bream": 0
+    },
+    "delivery": "available",
+    "discoveries": [
+      "havenport",
+      "saltglass-bay"
+    ],
+    "story": {
+      "metMira": false,
+      "outingInvited": false,
+      "outingVisitedSaltglass": false,
+      "outingComplete": false,
+      "homeSeen": false,
+      "prologueSeen": true
+    },
+    "player": {
+      "x": -1.8891093134001684,
+      "z": -391.57801857531575,
+      "heading": 0.7853981633980001,
+      "mode": "walk",
+      "island": "saltglass-bay"
+    },
+    "boat": {
+      "x": 63,
+      "z": -340,
+      "heading": 0,
+      "docked": "saltglass-bay"
+    },
+    "settings": {
+      "muted": false,
+      "volume": 0.35,
+      "music": 0.7,
+      "ambience": 0.35,
+      "sfx": 0.55,
+      "reducedMotion": false,
+      "instantText": false
+    },
+    "cozy": {
+      "version": 1,
+      "errands": {
+        "beacon": "available",
+        "tideNotes": "available",
+        "marketOrder": "available"
+      },
+      "sights": [],
+      "tideSurvey": [],
+      "miraReflection": false
+    }
+  }
+}
