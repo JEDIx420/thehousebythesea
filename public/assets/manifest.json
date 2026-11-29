@@ -46,7 +46,7 @@
     {
       "id": "havenport-ground",
       "anchor": [
-        584,
+        796,
         376
       ],
       "license": "MIT",
@@ -54,22 +54,22 @@
       "category": "ground",
       "x": 2,
       "y": 2,
-      "width": 1088,
-      "height": 576
+      "width": 1312,
+      "height": 640
     },
     {
       "id": "saltglass-ground",
       "anchor": [
-        368,
+        552,
         276
       ],
       "license": "MIT",
       "source": "assets/source/land.mjs + world.json",
       "category": "ground",
-      "x": 1094,
-      "y": 2,
-      "width": 768,
-      "height": 448
+      "x": 2,
+      "y": 646,
+      "width": 960,
+      "height": 480
     },
     {
       "id": "portrait-rowan-neutral-0",
@@ -83,8 +83,8 @@
       "actor": "rowan",
       "expression": "neutral",
       "index": 0,
-      "x": 1866,
-      "y": 2,
+      "x": 966,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -100,8 +100,8 @@
       "actor": "rowan",
       "expression": "neutral",
       "index": 1,
-      "x": 2,
-      "y": 582,
+      "x": 1066,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -117,8 +117,8 @@
       "actor": "rowan",
       "expression": "happy",
       "index": 0,
-      "x": 102,
-      "y": 582,
+      "x": 1166,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -134,8 +134,8 @@
       "actor": "rowan",
       "expression": "happy",
       "index": 1,
-      "x": 202,
-      "y": 582,
+      "x": 1266,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -151,8 +151,8 @@
       "actor": "rowan",
       "expression": "thoughtful",
       "index": 0,
-      "x": 302,
-      "y": 582,
+      "x": 1366,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -168,8 +168,8 @@
       "actor": "rowan",
       "expression": "thoughtful",
       "index": 1,
-      "x": 402,
-      "y": 582,
+      "x": 1466,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -185,8 +185,8 @@
       "actor": "rowan",
       "expression": "surprised",
       "index": 0,
-      "x": 502,
-      "y": 582,
+      "x": 1566,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -202,8 +202,8 @@
       "actor": "rowan",
       "expression": "surprised",
       "index": 1,
-      "x": 602,
-      "y": 582,
+      "x": 1666,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -219,8 +219,8 @@
       "actor": "mira",
       "expression": "neutral",
       "index": 0,
-      "x": 702,
-      "y": 582,
+      "x": 1766,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -236,8 +236,8 @@
       "actor": "mira",
       "expression": "neutral",
       "index": 1,
-      "x": 802,
-      "y": 582,
+      "x": 1866,
+      "y": 646,
       "width": 96,
       "height": 128
     },
@@ -253,8 +253,8 @@
       "actor": "mira",
       "expression": "happy",
       "index": 0,
-      "x": 902,
-      "y": 582,
+      "x": 2,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -270,8 +270,8 @@
       "actor": "mira",
       "expression": "happy",
       "index": 1,
-      "x": 1002,
-      "y": 582,
+      "x": 102,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -287,8 +287,8 @@
       "actor": "mira",
       "expression": "thoughtful",
       "index": 0,
-      "x": 1102,
-      "y": 582,
+      "x": 202,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -304,8 +304,8 @@
       "actor": "mira",
       "expression": "thoughtful",
       "index": 1,
-      "x": 1202,
-      "y": 582,
+      "x": 302,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -321,8 +321,8 @@
       "actor": "mira",
       "expression": "surprised",
       "index": 0,
-      "x": 1302,
-      "y": 582,
+      "x": 402,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -338,8 +338,8 @@
       "actor": "mira",
       "expression": "surprised",
       "index": 1,
-      "x": 1402,
-      "y": 582,
+      "x": 502,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -355,8 +355,8 @@
       "actor": "ellis",
       "expression": "neutral",
       "index": 0,
-      "x": 1502,
-      "y": 582,
+      "x": 602,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -372,8 +372,8 @@
       "actor": "ellis",
       "expression": "neutral",
       "index": 1,
-      "x": 1602,
-      "y": 582,
+      "x": 702,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -389,8 +389,8 @@
       "actor": "ellis",
       "expression": "happy",
       "index": 0,
-      "x": 1702,
-      "y": 582,
+      "x": 802,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -406,8 +406,8 @@
       "actor": "ellis",
       "expression": "happy",
       "index": 1,
-      "x": 1802,
-      "y": 582,
+      "x": 902,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -423,8 +423,8 @@
       "actor": "ellis",
       "expression": "thoughtful",
       "index": 0,
-      "x": 1902,
-      "y": 582,
+      "x": 1002,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -440,8 +440,8 @@
       "actor": "ellis",
       "expression": "thoughtful",
       "index": 1,
-      "x": 2,
-      "y": 714,
+      "x": 1102,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -457,8 +457,8 @@
       "actor": "tomas",
       "expression": "neutral",
       "index": 0,
-      "x": 102,
-      "y": 714,
+      "x": 1202,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -474,8 +474,8 @@
       "actor": "tomas",
       "expression": "neutral",
       "index": 1,
-      "x": 202,
-      "y": 714,
+      "x": 1302,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -491,8 +491,8 @@
       "actor": "tomas",
       "expression": "happy",
       "index": 0,
-      "x": 302,
-      "y": 714,
+      "x": 1402,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -508,8 +508,8 @@
       "actor": "tomas",
       "expression": "happy",
       "index": 1,
-      "x": 402,
-      "y": 714,
+      "x": 1502,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -525,8 +525,8 @@
       "actor": "tomas",
       "expression": "thoughtful",
       "index": 0,
-      "x": 502,
-      "y": 714,
+      "x": 1602,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -542,8 +542,8 @@
       "actor": "tomas",
       "expression": "thoughtful",
       "index": 1,
-      "x": 602,
-      "y": 714,
+      "x": 1702,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -559,8 +559,8 @@
       "actor": "nessa",
       "expression": "neutral",
       "index": 0,
-      "x": 702,
-      "y": 714,
+      "x": 1802,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -576,8 +576,8 @@
       "actor": "nessa",
       "expression": "neutral",
       "index": 1,
-      "x": 802,
-      "y": 714,
+      "x": 1902,
+      "y": 1130,
       "width": 96,
       "height": 128
     },
@@ -593,8 +593,8 @@
       "actor": "nessa",
       "expression": "happy",
       "index": 0,
-      "x": 902,
-      "y": 714,
+      "x": 2,
+      "y": 1262,
       "width": 96,
       "height": 128
     },
@@ -610,8 +610,8 @@
       "actor": "nessa",
       "expression": "happy",
       "index": 1,
-      "x": 1002,
-      "y": 714,
+      "x": 102,
+      "y": 1262,
       "width": 96,
       "height": 128
     },
@@ -627,8 +627,8 @@
       "actor": "nessa",
       "expression": "thoughtful",
       "index": 0,
-      "x": 1102,
-      "y": 714,
+      "x": 202,
+      "y": 1262,
       "width": 96,
       "height": 128
     },
@@ -644,8 +644,8 @@
       "actor": "nessa",
       "expression": "thoughtful",
       "index": 1,
-      "x": 1202,
-      "y": 714,
+      "x": 302,
+      "y": 1262,
       "width": 96,
       "height": 128
     },
@@ -668,8 +668,8 @@
         -11
       ],
       "depthY": -116.1,
-      "x": 1302,
-      "y": 714,
+      "x": 402,
+      "y": 1262,
       "width": 406,
       "height": 220
     },
@@ -687,8 +687,8 @@
         -6.75,
         -82.25
       ],
-      "x": 1712,
-      "y": 714,
+      "x": 812,
+      "y": 1262,
       "width": 17,
       "height": 37
     },
@@ -706,8 +706,8 @@
         -6.25,
         -78.75
       ],
-      "x": 1733,
-      "y": 714,
+      "x": 833,
+      "y": 1262,
       "width": 17,
       "height": 37
     },
@@ -725,8 +725,8 @@
         -5.75,
         -75.25
       ],
-      "x": 1754,
-      "y": 714,
+      "x": 854,
+      "y": 1262,
       "width": 17,
       "height": 37
     },
@@ -744,8 +744,8 @@
         -5.25,
         -71.75
       ],
-      "x": 1775,
-      "y": 714,
+      "x": 875,
+      "y": 1262,
       "width": 17,
       "height": 37
     },
@@ -763,8 +763,8 @@
         -4.75,
         -68.25
       ],
-      "x": 1796,
-      "y": 714,
+      "x": 896,
+      "y": 1262,
       "width": 17,
       "height": 37
     },
@@ -782,8 +782,8 @@
         -4.25,
         -64.75
       ],
-      "x": 1817,
-      "y": 714,
+      "x": 917,
+      "y": 1262,
       "width": 17,
       "height": 37
     },
@@ -801,8 +801,8 @@
         -4.833333333333334,
         -61.41666666666667
       ],
-      "x": 1838,
-      "y": 714,
+      "x": 938,
+      "y": 1262,
       "width": 25,
       "height": 33
     },
@@ -820,8 +820,8 @@
         -6.5,
         -58.25
       ],
-      "x": 1867,
-      "y": 714,
+      "x": 967,
+      "y": 1262,
       "width": 25,
       "height": 33
     },
@@ -839,8 +839,8 @@
         -8.166666666666668,
         -55.08333333333333
       ],
-      "x": 1896,
-      "y": 714,
+      "x": 996,
+      "y": 1262,
       "width": 25,
       "height": 33
     },
@@ -858,8 +858,8 @@
         -9.833333333333334,
         -51.91666666666667
       ],
-      "x": 1925,
-      "y": 714,
+      "x": 1025,
+      "y": 1262,
       "width": 25,
       "height": 33
     },
@@ -877,8 +877,8 @@
         -11.5,
         -48.75
       ],
-      "x": 1954,
-      "y": 714,
+      "x": 1054,
+      "y": 1262,
       "width": 25,
       "height": 33
     },
@@ -896,8 +896,8 @@
         -13.166666666666668,
         -45.58333333333333
       ],
-      "x": 1983,
-      "y": 714,
+      "x": 1083,
+      "y": 1262,
       "width": 25,
       "height": 33
     },
@@ -915,8 +915,8 @@
         -15.88888888888889,
         -44
       ],
-      "x": 2012,
-      "y": 714,
+      "x": 1112,
+      "y": 1262,
       "width": 21,
       "height": 37
     },
@@ -934,8 +934,8 @@
         -19.666666666666668,
         -44
       ],
-      "x": 2,
-      "y": 938,
+      "x": 1137,
+      "y": 1262,
       "width": 21,
       "height": 37
     },
@@ -953,8 +953,8 @@
         -34.77777777777778,
         -44
       ],
-      "x": 27,
-      "y": 938,
+      "x": 1162,
+      "y": 1262,
       "width": 21,
       "height": 37
     },
@@ -972,8 +972,8 @@
         -38.55555555555556,
         -44
       ],
-      "x": 52,
-      "y": 938,
+      "x": 1187,
+      "y": 1262,
       "width": 21,
       "height": 37
     },
@@ -991,8 +991,8 @@
         -42.33333333333333,
         -44
       ],
-      "x": 77,
-      "y": 938,
+      "x": 1212,
+      "y": 1262,
       "width": 21,
       "height": 37
     },
@@ -1010,8 +1010,8 @@
         -46.111111111111114,
         -44
       ],
-      "x": 102,
-      "y": 938,
+      "x": 1237,
+      "y": 1262,
       "width": 21,
       "height": 37
     },
@@ -1029,8 +1029,8 @@
         -49.8125,
         -44.625
       ],
-      "x": 127,
-      "y": 938,
+      "x": 1262,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1048,8 +1048,8 @@
         -53.4375,
         -45.875
       ],
-      "x": 146,
-      "y": 938,
+      "x": 1281,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1067,8 +1067,8 @@
         -57.0625,
         -47.125
       ],
-      "x": 165,
-      "y": 938,
+      "x": 1300,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1086,8 +1086,8 @@
         -60.6875,
         -48.375
       ],
-      "x": 184,
-      "y": 938,
+      "x": 1319,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1105,8 +1105,8 @@
         -64.3125,
         -49.625
       ],
-      "x": 203,
-      "y": 938,
+      "x": 1338,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1124,8 +1124,8 @@
         -67.9375,
         -50.875
       ],
-      "x": 222,
-      "y": 938,
+      "x": 1357,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1143,8 +1143,8 @@
         -71.5625,
         -52.125
       ],
-      "x": 241,
-      "y": 938,
+      "x": 1376,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1162,8 +1162,8 @@
         -75.1875,
         -53.375
       ],
-      "x": 260,
-      "y": 938,
+      "x": 1395,
+      "y": 1262,
       "width": 15,
       "height": 39
     },
@@ -1186,8 +1186,8 @@
         -28
       ],
       "depthY": -44.1,
-      "x": 279,
-      "y": 938,
+      "x": 1414,
+      "y": 1262,
       "width": 338,
       "height": 180
     },
@@ -1205,8 +1205,8 @@
         19.8,
         -57.1
       ],
-      "x": 621,
-      "y": 938,
+      "x": 1756,
+      "y": 1262,
       "width": 23,
       "height": 41
     },
@@ -1224,8 +1224,8 @@
         19.4,
         -53.3
       ],
-      "x": 648,
-      "y": 938,
+      "x": 1783,
+      "y": 1262,
       "width": 23,
       "height": 41
     },
@@ -1243,8 +1243,8 @@
         19,
         -49.5
       ],
-      "x": 675,
-      "y": 938,
+      "x": 1810,
+      "y": 1262,
       "width": 23,
       "height": 41
     },
@@ -1262,8 +1262,8 @@
         18.6,
         -45.7
       ],
-      "x": 702,
-      "y": 938,
+      "x": 1837,
+      "y": 1262,
       "width": 23,
       "height": 41
     },
@@ -1281,8 +1281,8 @@
         18.2,
         -41.9
       ],
-      "x": 729,
-      "y": 938,
+      "x": 1864,
+      "y": 1262,
       "width": 23,
       "height": 41
     },
@@ -1300,8 +1300,8 @@
         16.6,
         -39.1
       ],
-      "x": 756,
-      "y": 938,
+      "x": 1891,
+      "y": 1262,
       "width": 25,
       "height": 36
     },
@@ -1319,8 +1319,8 @@
         13.8,
         -37.3
       ],
-      "x": 785,
-      "y": 938,
+      "x": 1920,
+      "y": 1262,
       "width": 25,
       "height": 35
     },
@@ -1338,8 +1338,8 @@
         11,
         -35.5
       ],
-      "x": 814,
-      "y": 938,
+      "x": 1949,
+      "y": 1262,
       "width": 25,
       "height": 35
     },
@@ -1357,8 +1357,8 @@
         8.2,
         -33.7
       ],
-      "x": 843,
-      "y": 938,
+      "x": 1978,
+      "y": 1262,
       "width": 25,
       "height": 35
     },
@@ -1376,8 +1376,8 @@
         5.4,
         -31.9
       ],
-      "x": 872,
-      "y": 938,
+      "x": 2007,
+      "y": 1262,
       "width": 25,
       "height": 35
     },
@@ -1395,8 +1395,8 @@
         2.1875,
         -31
       ],
-      "x": 901,
-      "y": 938,
+      "x": 2,
+      "y": 1486,
       "width": 21,
       "height": 41
     },
@@ -1414,8 +1414,8 @@
         -1.4375,
         -31
       ],
-      "x": 926,
-      "y": 938,
+      "x": 27,
+      "y": 1486,
       "width": 21,
       "height": 41
     },
@@ -1433,8 +1433,8 @@
         -5.0625,
         -31
       ],
-      "x": 951,
-      "y": 938,
+      "x": 52,
+      "y": 1486,
       "width": 21,
       "height": 41
     },
@@ -1452,8 +1452,8 @@
         -19.5625,
         -31
       ],
-      "x": 976,
-      "y": 938,
+      "x": 77,
+      "y": 1486,
       "width": 21,
       "height": 41
     },
@@ -1471,8 +1471,8 @@
         -23.1875,
         -31
       ],
-      "x": 1001,
-      "y": 938,
+      "x": 102,
+      "y": 1486,
       "width": 21,
       "height": 41
     },
@@ -1490,8 +1490,8 @@
         -26.642857142857142,
         -31.928571428571427
       ],
-      "x": 1026,
-      "y": 938,
+      "x": 127,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1509,8 +1509,8 @@
         -29.928571428571427,
         -33.785714285714285
       ],
-      "x": 1041,
-      "y": 938,
+      "x": 142,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1528,8 +1528,8 @@
         -33.214285714285715,
         -35.64285714285714
       ],
-      "x": 1056,
-      "y": 938,
+      "x": 157,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1547,8 +1547,8 @@
         -36.5,
         -37.5
       ],
-      "x": 1071,
-      "y": 938,
+      "x": 172,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1566,8 +1566,8 @@
         -39.785714285714285,
         -39.35714285714286
       ],
-      "x": 1086,
-      "y": 938,
+      "x": 187,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1585,8 +1585,8 @@
         -43.07142857142857,
         -41.21428571428571
       ],
-      "x": 1101,
-      "y": 938,
+      "x": 202,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1604,8 +1604,8 @@
         -46.35714285714286,
         -43.07142857142857
       ],
-      "x": 1116,
-      "y": 938,
+      "x": 217,
+      "y": 1486,
       "width": 11,
       "height": 45
     },
@@ -1618,8 +1618,8 @@
       "license": "MIT",
       "source": "assets/source/land.mjs",
       "category": "sea",
-      "x": 1131,
-      "y": 938,
+      "x": 232,
+      "y": 1486,
       "width": 512,
       "height": 256
     },
@@ -1632,8 +1632,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "memory",
-      "x": 1647,
-      "y": 938,
+      "x": 748,
+      "y": 1486,
       "width": 32,
       "height": 48
     },
@@ -1647,8 +1647,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 1683,
-      "y": 938,
+      "x": 784,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1662,8 +1662,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 1751,
-      "y": 938,
+      "x": 852,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1677,8 +1677,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 1819,
-      "y": 938,
+      "x": 920,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1692,8 +1692,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 1887,
-      "y": 938,
+      "x": 988,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1707,8 +1707,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 1955,
-      "y": 938,
+      "x": 1056,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1722,8 +1722,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 2,
-      "y": 1198,
+      "x": 1124,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1737,8 +1737,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 70,
-      "y": 1198,
+      "x": 1192,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1752,8 +1752,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 138,
-      "y": 1198,
+      "x": 1260,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1767,8 +1767,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 206,
-      "y": 1198,
+      "x": 1328,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1782,8 +1782,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 274,
-      "y": 1198,
+      "x": 1396,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1797,8 +1797,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 342,
-      "y": 1198,
+      "x": 1464,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1812,8 +1812,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "land",
-      "x": 410,
-      "y": 1198,
+      "x": 1532,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1827,8 +1827,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "dock",
-      "x": 478,
-      "y": 1198,
+      "x": 1600,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1842,8 +1842,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "dock",
-      "x": 546,
-      "y": 1198,
+      "x": 1668,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1857,8 +1857,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "dock",
-      "x": 614,
-      "y": 1198,
+      "x": 1736,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1872,8 +1872,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "ground",
       "collision": "dock",
-      "x": 682,
-      "y": 1198,
+      "x": 1804,
+      "y": 1486,
       "width": 64,
       "height": 40
     },
@@ -1891,8 +1891,8 @@
       "animation": "fish",
       "index": 0,
       "fps": 1,
-      "x": 750,
-      "y": 1198,
+      "x": 1872,
+      "y": 1486,
       "width": 48,
       "height": 72
     },
@@ -1910,8 +1910,8 @@
       "animation": "fish",
       "index": 1,
       "fps": 1,
-      "x": 802,
-      "y": 1198,
+      "x": 1924,
+      "y": 1486,
       "width": 48,
       "height": 72
     },
@@ -1929,8 +1929,8 @@
       "animation": "fish",
       "index": 0,
       "fps": 1,
-      "x": 854,
-      "y": 1198,
+      "x": 1976,
+      "y": 1486,
       "width": 48,
       "height": 72
     },
@@ -1948,8 +1948,8 @@
       "animation": "fish",
       "index": 1,
       "fps": 1,
-      "x": 906,
-      "y": 1198,
+      "x": 2,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -1967,8 +1967,8 @@
       "animation": "fish",
       "index": 0,
       "fps": 1,
-      "x": 958,
-      "y": 1198,
+      "x": 54,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -1986,8 +1986,8 @@
       "animation": "fish",
       "index": 1,
       "fps": 1,
-      "x": 1010,
-      "y": 1198,
+      "x": 106,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2005,8 +2005,8 @@
       "animation": "fish",
       "index": 0,
       "fps": 1,
-      "x": 1062,
-      "y": 1198,
+      "x": 158,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2024,8 +2024,8 @@
       "animation": "fish",
       "index": 1,
       "fps": 1,
-      "x": 1114,
-      "y": 1198,
+      "x": 210,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2043,8 +2043,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1166,
-      "y": 1198,
+      "x": 262,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2062,8 +2062,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1218,
-      "y": 1198,
+      "x": 314,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2081,8 +2081,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1270,
-      "y": 1198,
+      "x": 366,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2100,8 +2100,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1322,
-      "y": 1198,
+      "x": 418,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2119,8 +2119,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1374,
-      "y": 1198,
+      "x": 470,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2138,8 +2138,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1426,
-      "y": 1198,
+      "x": 522,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2157,8 +2157,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1478,
-      "y": 1198,
+      "x": 574,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2176,8 +2176,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1530,
-      "y": 1198,
+      "x": 626,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2195,8 +2195,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1582,
-      "y": 1198,
+      "x": 678,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2214,8 +2214,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1634,
-      "y": 1198,
+      "x": 730,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2233,8 +2233,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1686,
-      "y": 1198,
+      "x": 782,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2252,8 +2252,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1738,
-      "y": 1198,
+      "x": 834,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2271,8 +2271,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1790,
-      "y": 1198,
+      "x": 886,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2290,8 +2290,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1842,
-      "y": 1198,
+      "x": 938,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2309,8 +2309,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1894,
-      "y": 1198,
+      "x": 990,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2328,8 +2328,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1946,
-      "y": 1198,
+      "x": 1042,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2347,8 +2347,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1998,
-      "y": 1198,
+      "x": 1094,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2366,8 +2366,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 2,
-      "y": 1274,
+      "x": 1146,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2385,8 +2385,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 54,
-      "y": 1274,
+      "x": 1198,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2404,8 +2404,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 106,
-      "y": 1274,
+      "x": 1250,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2423,8 +2423,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 158,
-      "y": 1274,
+      "x": 1302,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2442,8 +2442,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 210,
-      "y": 1274,
+      "x": 1354,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2461,8 +2461,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 262,
-      "y": 1274,
+      "x": 1406,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2480,8 +2480,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 314,
-      "y": 1274,
+      "x": 1458,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2499,8 +2499,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 366,
-      "y": 1274,
+      "x": 1510,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2518,8 +2518,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 418,
-      "y": 1274,
+      "x": 1562,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2537,8 +2537,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 470,
-      "y": 1274,
+      "x": 1614,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2556,8 +2556,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 522,
-      "y": 1274,
+      "x": 1666,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2575,8 +2575,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 574,
-      "y": 1274,
+      "x": 1718,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2594,8 +2594,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 626,
-      "y": 1274,
+      "x": 1770,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2613,8 +2613,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 678,
-      "y": 1274,
+      "x": 1822,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2632,8 +2632,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 730,
-      "y": 1274,
+      "x": 1874,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2651,8 +2651,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 782,
-      "y": 1274,
+      "x": 1926,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2670,8 +2670,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 834,
-      "y": 1274,
+      "x": 1978,
+      "y": 1746,
       "width": 48,
       "height": 72
     },
@@ -2689,8 +2689,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 886,
-      "y": 1274,
+      "x": 2,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2708,8 +2708,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 938,
-      "y": 1274,
+      "x": 54,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2727,8 +2727,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 990,
-      "y": 1274,
+      "x": 106,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2746,8 +2746,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1042,
-      "y": 1274,
+      "x": 158,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2765,8 +2765,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1094,
-      "y": 1274,
+      "x": 210,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2784,8 +2784,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1146,
-      "y": 1274,
+      "x": 262,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2803,8 +2803,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1198,
-      "y": 1274,
+      "x": 314,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2822,8 +2822,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1250,
-      "y": 1274,
+      "x": 366,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2841,8 +2841,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1302,
-      "y": 1274,
+      "x": 418,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2860,8 +2860,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1354,
-      "y": 1274,
+      "x": 470,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2879,8 +2879,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1406,
-      "y": 1274,
+      "x": 522,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2898,8 +2898,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1458,
-      "y": 1274,
+      "x": 574,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2917,8 +2917,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1510,
-      "y": 1274,
+      "x": 626,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2936,8 +2936,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1562,
-      "y": 1274,
+      "x": 678,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2955,8 +2955,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1614,
-      "y": 1274,
+      "x": 730,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2974,8 +2974,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1666,
-      "y": 1274,
+      "x": 782,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -2993,8 +2993,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1718,
-      "y": 1274,
+      "x": 834,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3012,8 +3012,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1770,
-      "y": 1274,
+      "x": 886,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3031,8 +3031,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1822,
-      "y": 1274,
+      "x": 938,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3050,8 +3050,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1874,
-      "y": 1274,
+      "x": 990,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3069,8 +3069,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1926,
-      "y": 1274,
+      "x": 1042,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3088,8 +3088,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1978,
-      "y": 1274,
+      "x": 1094,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3107,8 +3107,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 2,
-      "y": 1350,
+      "x": 1146,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3126,8 +3126,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 54,
-      "y": 1350,
+      "x": 1198,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3145,8 +3145,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 106,
-      "y": 1350,
+      "x": 1250,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3164,8 +3164,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 158,
-      "y": 1350,
+      "x": 1302,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3183,8 +3183,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 210,
-      "y": 1350,
+      "x": 1354,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3202,8 +3202,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 262,
-      "y": 1350,
+      "x": 1406,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3221,8 +3221,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 314,
-      "y": 1350,
+      "x": 1458,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3240,8 +3240,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 366,
-      "y": 1350,
+      "x": 1510,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3259,8 +3259,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 418,
-      "y": 1350,
+      "x": 1562,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3278,8 +3278,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 470,
-      "y": 1350,
+      "x": 1614,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3297,8 +3297,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 522,
-      "y": 1350,
+      "x": 1666,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3316,8 +3316,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 574,
-      "y": 1350,
+      "x": 1718,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3335,8 +3335,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 626,
-      "y": 1350,
+      "x": 1770,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3354,8 +3354,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 678,
-      "y": 1350,
+      "x": 1822,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3373,8 +3373,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 730,
-      "y": 1350,
+      "x": 1874,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3392,8 +3392,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 782,
-      "y": 1350,
+      "x": 1926,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3411,8 +3411,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 834,
-      "y": 1350,
+      "x": 1978,
+      "y": 1822,
       "width": 48,
       "height": 72
     },
@@ -3430,8 +3430,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 886,
-      "y": 1350,
+      "x": 2,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3449,8 +3449,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 938,
-      "y": 1350,
+      "x": 54,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3468,8 +3468,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 990,
-      "y": 1350,
+      "x": 106,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3487,8 +3487,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1042,
-      "y": 1350,
+      "x": 158,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3506,8 +3506,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1094,
-      "y": 1350,
+      "x": 210,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3525,8 +3525,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1146,
-      "y": 1350,
+      "x": 262,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3544,8 +3544,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1198,
-      "y": 1350,
+      "x": 314,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3563,8 +3563,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1250,
-      "y": 1350,
+      "x": 366,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3582,8 +3582,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1302,
-      "y": 1350,
+      "x": 418,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3601,8 +3601,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1354,
-      "y": 1350,
+      "x": 470,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3620,8 +3620,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1406,
-      "y": 1350,
+      "x": 522,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3639,8 +3639,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1458,
-      "y": 1350,
+      "x": 574,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3658,8 +3658,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1510,
-      "y": 1350,
+      "x": 626,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3677,8 +3677,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1562,
-      "y": 1350,
+      "x": 678,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3696,8 +3696,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1614,
-      "y": 1350,
+      "x": 730,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3715,8 +3715,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1666,
-      "y": 1350,
+      "x": 782,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3734,8 +3734,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1718,
-      "y": 1350,
+      "x": 834,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3753,8 +3753,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1770,
-      "y": 1350,
+      "x": 886,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3772,8 +3772,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1822,
-      "y": 1350,
+      "x": 938,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3791,8 +3791,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1874,
-      "y": 1350,
+      "x": 990,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3810,8 +3810,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1926,
-      "y": 1350,
+      "x": 1042,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3829,8 +3829,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1978,
-      "y": 1350,
+      "x": 1094,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3848,8 +3848,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 2,
-      "y": 1426,
+      "x": 1146,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3867,8 +3867,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 54,
-      "y": 1426,
+      "x": 1198,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3886,8 +3886,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 106,
-      "y": 1426,
+      "x": 1250,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3905,8 +3905,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 158,
-      "y": 1426,
+      "x": 1302,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3924,8 +3924,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 210,
-      "y": 1426,
+      "x": 1354,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3943,8 +3943,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 262,
-      "y": 1426,
+      "x": 1406,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3962,8 +3962,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 314,
-      "y": 1426,
+      "x": 1458,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -3981,8 +3981,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 366,
-      "y": 1426,
+      "x": 1510,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4000,8 +4000,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 418,
-      "y": 1426,
+      "x": 1562,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4019,8 +4019,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 470,
-      "y": 1426,
+      "x": 1614,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4038,8 +4038,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 522,
-      "y": 1426,
+      "x": 1666,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4057,8 +4057,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 574,
-      "y": 1426,
+      "x": 1718,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4076,8 +4076,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 626,
-      "y": 1426,
+      "x": 1770,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4095,8 +4095,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 678,
-      "y": 1426,
+      "x": 1822,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4114,8 +4114,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 730,
-      "y": 1426,
+      "x": 1874,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4133,8 +4133,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 782,
-      "y": 1426,
+      "x": 1926,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4152,8 +4152,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 834,
-      "y": 1426,
+      "x": 1978,
+      "y": 1898,
       "width": 48,
       "height": 72
     },
@@ -4171,8 +4171,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 886,
-      "y": 1426,
+      "x": 2,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4190,8 +4190,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 938,
-      "y": 1426,
+      "x": 54,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4209,8 +4209,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 990,
-      "y": 1426,
+      "x": 106,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4228,8 +4228,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1042,
-      "y": 1426,
+      "x": 158,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4247,8 +4247,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1094,
-      "y": 1426,
+      "x": 210,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4266,8 +4266,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1146,
-      "y": 1426,
+      "x": 262,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4285,8 +4285,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1198,
-      "y": 1426,
+      "x": 314,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4304,8 +4304,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1250,
-      "y": 1426,
+      "x": 366,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4323,8 +4323,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1302,
-      "y": 1426,
+      "x": 418,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4342,8 +4342,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1354,
-      "y": 1426,
+      "x": 470,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4361,8 +4361,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1406,
-      "y": 1426,
+      "x": 522,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4380,8 +4380,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1458,
-      "y": 1426,
+      "x": 574,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4399,8 +4399,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1510,
-      "y": 1426,
+      "x": 626,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4418,8 +4418,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1562,
-      "y": 1426,
+      "x": 678,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4437,8 +4437,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1614,
-      "y": 1426,
+      "x": 730,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4456,8 +4456,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1666,
-      "y": 1426,
+      "x": 782,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4475,8 +4475,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1718,
-      "y": 1426,
+      "x": 834,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4494,8 +4494,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1770,
-      "y": 1426,
+      "x": 886,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4513,8 +4513,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1822,
-      "y": 1426,
+      "x": 938,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4532,8 +4532,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1874,
-      "y": 1426,
+      "x": 990,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4551,8 +4551,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1926,
-      "y": 1426,
+      "x": 1042,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4570,8 +4570,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1978,
-      "y": 1426,
+      "x": 1094,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4589,8 +4589,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 2,
-      "y": 1502,
+      "x": 1146,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4608,8 +4608,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 54,
-      "y": 1502,
+      "x": 1198,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4627,8 +4627,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 106,
-      "y": 1502,
+      "x": 1250,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4646,8 +4646,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 158,
-      "y": 1502,
+      "x": 1302,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4665,8 +4665,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 210,
-      "y": 1502,
+      "x": 1354,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4684,8 +4684,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 262,
-      "y": 1502,
+      "x": 1406,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4703,8 +4703,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 314,
-      "y": 1502,
+      "x": 1458,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4722,8 +4722,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 366,
-      "y": 1502,
+      "x": 1510,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4741,8 +4741,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 418,
-      "y": 1502,
+      "x": 1562,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4760,8 +4760,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 470,
-      "y": 1502,
+      "x": 1614,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4779,8 +4779,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 522,
-      "y": 1502,
+      "x": 1666,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4798,8 +4798,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 574,
-      "y": 1502,
+      "x": 1718,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4817,8 +4817,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 626,
-      "y": 1502,
+      "x": 1770,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4836,8 +4836,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 678,
-      "y": 1502,
+      "x": 1822,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4855,8 +4855,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 730,
-      "y": 1502,
+      "x": 1874,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4874,8 +4874,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 782,
-      "y": 1502,
+      "x": 1926,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4893,8 +4893,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 834,
-      "y": 1502,
+      "x": 1978,
+      "y": 1974,
       "width": 48,
       "height": 72
     },
@@ -4912,8 +4912,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 886,
-      "y": 1502,
+      "x": 2,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -4931,8 +4931,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 938,
-      "y": 1502,
+      "x": 54,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -4950,8 +4950,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 990,
-      "y": 1502,
+      "x": 106,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -4969,8 +4969,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1042,
-      "y": 1502,
+      "x": 158,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -4988,8 +4988,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1094,
-      "y": 1502,
+      "x": 210,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5007,8 +5007,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1146,
-      "y": 1502,
+      "x": 262,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5026,8 +5026,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1198,
-      "y": 1502,
+      "x": 314,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5045,8 +5045,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1250,
-      "y": 1502,
+      "x": 366,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5064,8 +5064,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1302,
-      "y": 1502,
+      "x": 418,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5083,8 +5083,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1354,
-      "y": 1502,
+      "x": 470,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5102,8 +5102,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1406,
-      "y": 1502,
+      "x": 522,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5121,8 +5121,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1458,
-      "y": 1502,
+      "x": 574,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5140,8 +5140,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1510,
-      "y": 1502,
+      "x": 626,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5159,8 +5159,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1562,
-      "y": 1502,
+      "x": 678,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5178,8 +5178,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1614,
-      "y": 1502,
+      "x": 730,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5197,8 +5197,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1666,
-      "y": 1502,
+      "x": 782,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5216,8 +5216,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1718,
-      "y": 1502,
+      "x": 834,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5235,8 +5235,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1770,
-      "y": 1502,
+      "x": 886,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5254,8 +5254,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1822,
-      "y": 1502,
+      "x": 938,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5273,8 +5273,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1874,
-      "y": 1502,
+      "x": 990,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5292,8 +5292,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1926,
-      "y": 1502,
+      "x": 1042,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5311,8 +5311,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1978,
-      "y": 1502,
+      "x": 1094,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5330,8 +5330,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 2,
-      "y": 1578,
+      "x": 1146,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5349,8 +5349,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 54,
-      "y": 1578,
+      "x": 1198,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5368,8 +5368,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 106,
-      "y": 1578,
+      "x": 1250,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5387,8 +5387,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 158,
-      "y": 1578,
+      "x": 1302,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5406,8 +5406,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 210,
-      "y": 1578,
+      "x": 1354,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5425,8 +5425,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 262,
-      "y": 1578,
+      "x": 1406,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5444,8 +5444,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 314,
-      "y": 1578,
+      "x": 1458,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5463,8 +5463,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 366,
-      "y": 1578,
+      "x": 1510,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5482,8 +5482,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 418,
-      "y": 1578,
+      "x": 1562,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5501,8 +5501,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 470,
-      "y": 1578,
+      "x": 1614,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5520,8 +5520,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 522,
-      "y": 1578,
+      "x": 1666,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5539,8 +5539,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 574,
-      "y": 1578,
+      "x": 1718,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5558,8 +5558,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 626,
-      "y": 1578,
+      "x": 1770,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5577,8 +5577,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 678,
-      "y": 1578,
+      "x": 1822,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5596,8 +5596,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 730,
-      "y": 1578,
+      "x": 1874,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5615,8 +5615,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 782,
-      "y": 1578,
+      "x": 1926,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5634,8 +5634,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 834,
-      "y": 1578,
+      "x": 1978,
+      "y": 2050,
       "width": 48,
       "height": 72
     },
@@ -5653,8 +5653,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 886,
-      "y": 1578,
+      "x": 2,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5672,8 +5672,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 938,
-      "y": 1578,
+      "x": 54,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5691,8 +5691,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 990,
-      "y": 1578,
+      "x": 106,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5710,8 +5710,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1042,
-      "y": 1578,
+      "x": 158,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5729,8 +5729,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1094,
-      "y": 1578,
+      "x": 210,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5748,8 +5748,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1146,
-      "y": 1578,
+      "x": 262,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5767,8 +5767,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1198,
-      "y": 1578,
+      "x": 314,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5786,8 +5786,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1250,
-      "y": 1578,
+      "x": 366,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5805,8 +5805,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1302,
-      "y": 1578,
+      "x": 418,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5824,8 +5824,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1354,
-      "y": 1578,
+      "x": 470,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5843,8 +5843,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1406,
-      "y": 1578,
+      "x": 522,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5862,8 +5862,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1458,
-      "y": 1578,
+      "x": 574,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5881,8 +5881,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1510,
-      "y": 1578,
+      "x": 626,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5900,8 +5900,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1562,
-      "y": 1578,
+      "x": 678,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5919,8 +5919,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1614,
-      "y": 1578,
+      "x": 730,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5938,8 +5938,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1666,
-      "y": 1578,
+      "x": 782,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5957,8 +5957,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1718,
-      "y": 1578,
+      "x": 834,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5976,8 +5976,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1770,
-      "y": 1578,
+      "x": 886,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -5995,8 +5995,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1822,
-      "y": 1578,
+      "x": 938,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6014,8 +6014,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1874,
-      "y": 1578,
+      "x": 990,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6033,8 +6033,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1926,
-      "y": 1578,
+      "x": 1042,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6052,8 +6052,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1978,
-      "y": 1578,
+      "x": 1094,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6071,8 +6071,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 2,
-      "y": 1654,
+      "x": 1146,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6090,8 +6090,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 54,
-      "y": 1654,
+      "x": 1198,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6109,8 +6109,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 106,
-      "y": 1654,
+      "x": 1250,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6128,8 +6128,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 158,
-      "y": 1654,
+      "x": 1302,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6147,8 +6147,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 210,
-      "y": 1654,
+      "x": 1354,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6166,8 +6166,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 262,
-      "y": 1654,
+      "x": 1406,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6185,8 +6185,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 314,
-      "y": 1654,
+      "x": 1458,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6204,8 +6204,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 366,
-      "y": 1654,
+      "x": 1510,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6223,8 +6223,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 418,
-      "y": 1654,
+      "x": 1562,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6242,8 +6242,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 470,
-      "y": 1654,
+      "x": 1614,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6261,8 +6261,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 522,
-      "y": 1654,
+      "x": 1666,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6280,8 +6280,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 574,
-      "y": 1654,
+      "x": 1718,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6299,8 +6299,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 626,
-      "y": 1654,
+      "x": 1770,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6318,8 +6318,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 678,
-      "y": 1654,
+      "x": 1822,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6337,8 +6337,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 730,
-      "y": 1654,
+      "x": 1874,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6356,8 +6356,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 782,
-      "y": 1654,
+      "x": 1926,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6375,8 +6375,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 834,
-      "y": 1654,
+      "x": 1978,
+      "y": 2126,
       "width": 48,
       "height": 72
     },
@@ -6394,8 +6394,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 886,
-      "y": 1654,
+      "x": 2,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6413,8 +6413,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 938,
-      "y": 1654,
+      "x": 54,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6432,8 +6432,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 990,
-      "y": 1654,
+      "x": 106,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6451,8 +6451,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1042,
-      "y": 1654,
+      "x": 158,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6470,8 +6470,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1094,
-      "y": 1654,
+      "x": 210,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6489,8 +6489,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1146,
-      "y": 1654,
+      "x": 262,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6508,8 +6508,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1198,
-      "y": 1654,
+      "x": 314,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6527,8 +6527,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1250,
-      "y": 1654,
+      "x": 366,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6546,8 +6546,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1302,
-      "y": 1654,
+      "x": 418,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6565,8 +6565,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1354,
-      "y": 1654,
+      "x": 470,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6584,8 +6584,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1406,
-      "y": 1654,
+      "x": 522,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6603,8 +6603,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1458,
-      "y": 1654,
+      "x": 574,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6622,8 +6622,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1510,
-      "y": 1654,
+      "x": 626,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6641,8 +6641,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1562,
-      "y": 1654,
+      "x": 678,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6660,8 +6660,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1614,
-      "y": 1654,
+      "x": 730,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6679,8 +6679,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1666,
-      "y": 1654,
+      "x": 782,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6698,8 +6698,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1718,
-      "y": 1654,
+      "x": 834,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6717,8 +6717,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1770,
-      "y": 1654,
+      "x": 886,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6736,8 +6736,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1822,
-      "y": 1654,
+      "x": 938,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6755,8 +6755,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1874,
-      "y": 1654,
+      "x": 990,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6774,8 +6774,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1926,
-      "y": 1654,
+      "x": 1042,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6793,8 +6793,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1978,
-      "y": 1654,
+      "x": 1094,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6812,8 +6812,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 2,
-      "y": 1730,
+      "x": 1146,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6831,8 +6831,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 54,
-      "y": 1730,
+      "x": 1198,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6850,8 +6850,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 106,
-      "y": 1730,
+      "x": 1250,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6869,8 +6869,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 158,
-      "y": 1730,
+      "x": 1302,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6888,8 +6888,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 210,
-      "y": 1730,
+      "x": 1354,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6907,8 +6907,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 262,
-      "y": 1730,
+      "x": 1406,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6926,8 +6926,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 314,
-      "y": 1730,
+      "x": 1458,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6945,8 +6945,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 366,
-      "y": 1730,
+      "x": 1510,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6964,8 +6964,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 418,
-      "y": 1730,
+      "x": 1562,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -6983,8 +6983,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 470,
-      "y": 1730,
+      "x": 1614,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7002,8 +7002,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 522,
-      "y": 1730,
+      "x": 1666,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7021,8 +7021,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 574,
-      "y": 1730,
+      "x": 1718,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7040,8 +7040,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 626,
-      "y": 1730,
+      "x": 1770,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7059,8 +7059,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 678,
-      "y": 1730,
+      "x": 1822,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7078,8 +7078,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 730,
-      "y": 1730,
+      "x": 1874,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7097,8 +7097,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 782,
-      "y": 1730,
+      "x": 1926,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7116,8 +7116,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 834,
-      "y": 1730,
+      "x": 1978,
+      "y": 2202,
       "width": 48,
       "height": 72
     },
@@ -7135,8 +7135,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 886,
-      "y": 1730,
+      "x": 2,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7154,8 +7154,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 938,
-      "y": 1730,
+      "x": 54,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7173,8 +7173,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 990,
-      "y": 1730,
+      "x": 106,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7192,8 +7192,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1042,
-      "y": 1730,
+      "x": 158,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7211,8 +7211,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1094,
-      "y": 1730,
+      "x": 210,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7230,8 +7230,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1146,
-      "y": 1730,
+      "x": 262,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7249,8 +7249,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1198,
-      "y": 1730,
+      "x": 314,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7268,8 +7268,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1250,
-      "y": 1730,
+      "x": 366,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7287,8 +7287,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1302,
-      "y": 1730,
+      "x": 418,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7306,8 +7306,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1354,
-      "y": 1730,
+      "x": 470,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7325,8 +7325,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1406,
-      "y": 1730,
+      "x": 522,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7344,8 +7344,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1458,
-      "y": 1730,
+      "x": 574,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7363,8 +7363,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1510,
-      "y": 1730,
+      "x": 626,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7382,8 +7382,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1562,
-      "y": 1730,
+      "x": 678,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7401,8 +7401,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1614,
-      "y": 1730,
+      "x": 730,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7420,8 +7420,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1666,
-      "y": 1730,
+      "x": 782,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7439,8 +7439,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1718,
-      "y": 1730,
+      "x": 834,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7458,8 +7458,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1770,
-      "y": 1730,
+      "x": 886,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7477,8 +7477,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1822,
-      "y": 1730,
+      "x": 938,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7496,8 +7496,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1874,
-      "y": 1730,
+      "x": 990,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7515,8 +7515,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1926,
-      "y": 1730,
+      "x": 1042,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7534,8 +7534,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1978,
-      "y": 1730,
+      "x": 1094,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7553,8 +7553,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 2,
-      "y": 1806,
+      "x": 1146,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7572,8 +7572,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 54,
-      "y": 1806,
+      "x": 1198,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7591,8 +7591,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 106,
-      "y": 1806,
+      "x": 1250,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7610,8 +7610,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 158,
-      "y": 1806,
+      "x": 1302,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7629,8 +7629,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 210,
-      "y": 1806,
+      "x": 1354,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7648,8 +7648,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 262,
-      "y": 1806,
+      "x": 1406,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7667,8 +7667,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 314,
-      "y": 1806,
+      "x": 1458,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7686,8 +7686,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 366,
-      "y": 1806,
+      "x": 1510,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7705,8 +7705,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 418,
-      "y": 1806,
+      "x": 1562,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7724,8 +7724,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 470,
-      "y": 1806,
+      "x": 1614,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7743,8 +7743,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 522,
-      "y": 1806,
+      "x": 1666,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7762,8 +7762,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 574,
-      "y": 1806,
+      "x": 1718,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7781,8 +7781,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 626,
-      "y": 1806,
+      "x": 1770,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7800,8 +7800,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 678,
-      "y": 1806,
+      "x": 1822,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7819,8 +7819,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 730,
-      "y": 1806,
+      "x": 1874,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7838,8 +7838,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 782,
-      "y": 1806,
+      "x": 1926,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7857,8 +7857,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 834,
-      "y": 1806,
+      "x": 1978,
+      "y": 2278,
       "width": 48,
       "height": 72
     },
@@ -7876,8 +7876,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 886,
-      "y": 1806,
+      "x": 2,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -7895,8 +7895,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 938,
-      "y": 1806,
+      "x": 54,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -7914,8 +7914,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 990,
-      "y": 1806,
+      "x": 106,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -7933,8 +7933,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1042,
-      "y": 1806,
+      "x": 158,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -7952,8 +7952,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 1094,
-      "y": 1806,
+      "x": 210,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -7971,8 +7971,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 1146,
-      "y": 1806,
+      "x": 262,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -7990,8 +7990,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1198,
-      "y": 1806,
+      "x": 314,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8009,8 +8009,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1250,
-      "y": 1806,
+      "x": 366,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8028,8 +8028,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1302,
-      "y": 1806,
+      "x": 418,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8047,8 +8047,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1354,
-      "y": 1806,
+      "x": 470,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8066,8 +8066,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1406,
-      "y": 1806,
+      "x": 522,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8085,8 +8085,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1458,
-      "y": 1806,
+      "x": 574,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8104,8 +8104,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1510,
-      "y": 1806,
+      "x": 626,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8123,8 +8123,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1562,
-      "y": 1806,
+      "x": 678,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8142,8 +8142,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1614,
-      "y": 1806,
+      "x": 730,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8161,8 +8161,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1666,
-      "y": 1806,
+      "x": 782,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8180,8 +8180,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1718,
-      "y": 1806,
+      "x": 834,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8199,8 +8199,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 1770,
-      "y": 1806,
+      "x": 886,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8218,8 +8218,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 1822,
-      "y": 1806,
+      "x": 938,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8237,8 +8237,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 1874,
-      "y": 1806,
+      "x": 990,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8256,8 +8256,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 1926,
-      "y": 1806,
+      "x": 1042,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8275,8 +8275,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 1978,
-      "y": 1806,
+      "x": 1094,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8294,8 +8294,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 2,
-      "y": 1882,
+      "x": 1146,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8313,8 +8313,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 54,
-      "y": 1882,
+      "x": 1198,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8332,8 +8332,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 106,
-      "y": 1882,
+      "x": 1250,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8351,8 +8351,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 158,
-      "y": 1882,
+      "x": 1302,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8370,8 +8370,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 210,
-      "y": 1882,
+      "x": 1354,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8389,8 +8389,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 262,
-      "y": 1882,
+      "x": 1406,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8408,8 +8408,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 314,
-      "y": 1882,
+      "x": 1458,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8427,8 +8427,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 366,
-      "y": 1882,
+      "x": 1510,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8446,8 +8446,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 418,
-      "y": 1882,
+      "x": 1562,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8465,8 +8465,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 470,
-      "y": 1882,
+      "x": 1614,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8484,8 +8484,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 522,
-      "y": 1882,
+      "x": 1666,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8503,8 +8503,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 574,
-      "y": 1882,
+      "x": 1718,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8522,8 +8522,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 626,
-      "y": 1882,
+      "x": 1770,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8541,8 +8541,8 @@
       "animation": "idle",
       "index": 0,
       "fps": 2,
-      "x": 678,
-      "y": 1882,
+      "x": 1822,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8560,8 +8560,8 @@
       "animation": "idle",
       "index": 1,
       "fps": 2,
-      "x": 730,
-      "y": 1882,
+      "x": 1874,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8579,8 +8579,8 @@
       "animation": "idle",
       "index": 2,
       "fps": 2,
-      "x": 782,
-      "y": 1882,
+      "x": 1926,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8598,8 +8598,8 @@
       "animation": "idle",
       "index": 3,
       "fps": 2,
-      "x": 834,
-      "y": 1882,
+      "x": 1978,
+      "y": 2354,
       "width": 48,
       "height": 72
     },
@@ -8617,8 +8617,8 @@
       "animation": "walk",
       "index": 0,
       "fps": 12,
-      "x": 886,
-      "y": 1882,
+      "x": 2,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8636,8 +8636,8 @@
       "animation": "walk",
       "index": 1,
       "fps": 12,
-      "x": 938,
-      "y": 1882,
+      "x": 54,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8655,8 +8655,8 @@
       "animation": "walk",
       "index": 2,
       "fps": 12,
-      "x": 990,
-      "y": 1882,
+      "x": 106,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8674,8 +8674,8 @@
       "animation": "walk",
       "index": 3,
       "fps": 12,
-      "x": 1042,
-      "y": 1882,
+      "x": 158,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8693,8 +8693,8 @@
       "animation": "walk",
       "index": 4,
       "fps": 12,
-      "x": 1094,
-      "y": 1882,
+      "x": 210,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8712,8 +8712,8 @@
       "animation": "walk",
       "index": 5,
       "fps": 12,
-      "x": 1146,
-      "y": 1882,
+      "x": 262,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8731,8 +8731,8 @@
       "animation": "walk",
       "index": 6,
       "fps": 12,
-      "x": 1198,
-      "y": 1882,
+      "x": 314,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8750,8 +8750,8 @@
       "animation": "walk",
       "index": 7,
       "fps": 12,
-      "x": 1250,
-      "y": 1882,
+      "x": 366,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8769,8 +8769,8 @@
       "animation": "walk",
       "index": 8,
       "fps": 12,
-      "x": 1302,
-      "y": 1882,
+      "x": 418,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8788,8 +8788,8 @@
       "animation": "walk",
       "index": 9,
       "fps": 12,
-      "x": 1354,
-      "y": 1882,
+      "x": 470,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8807,8 +8807,8 @@
       "animation": "walk",
       "index": 10,
       "fps": 12,
-      "x": 1406,
-      "y": 1882,
+      "x": 522,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8826,8 +8826,8 @@
       "animation": "walk",
       "index": 11,
       "fps": 12,
-      "x": 1458,
-      "y": 1882,
+      "x": 574,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8845,8 +8845,8 @@
       "animation": "sit",
       "index": 0,
       "fps": 2,
-      "x": 1510,
-      "y": 1882,
+      "x": 626,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8864,8 +8864,8 @@
       "animation": "sit",
       "index": 1,
       "fps": 2,
-      "x": 1562,
-      "y": 1882,
+      "x": 678,
+      "y": 2430,
       "width": 48,
       "height": 72
     },
@@ -8884,8 +8884,8 @@
         "width": 15,
         "depth": 15
       },
-      "x": 1614,
-      "y": 1882,
+      "x": 730,
+      "y": 2430,
       "width": 160,
       "height": 200
     },
@@ -8904,8 +8904,8 @@
         "width": 15,
         "depth": 15
       },
-      "x": 1778,
-      "y": 1882,
+      "x": 894,
+      "y": 2430,
       "width": 160,
       "height": 200
     },
@@ -8924,8 +8924,8 @@
         "width": 15,
         "depth": 15
       },
-      "x": 2,
-      "y": 2086,
+      "x": 1058,
+      "y": 2430,
       "width": 160,
       "height": 200
     },
@@ -8944,8 +8944,8 @@
         "width": 15,
         "depth": 15
       },
-      "x": 166,
-      "y": 2086,
+      "x": 1222,
+      "y": 2430,
       "width": 160,
       "height": 200
     },
@@ -8962,8 +8962,8 @@
         "width": 12,
         "depth": 8
       },
-      "x": 330,
-      "y": 2086,
+      "x": 1386,
+      "y": 2430,
       "width": 144,
       "height": 160
     },
@@ -8980,8 +8980,8 @@
         "width": 14,
         "depth": 12
       },
-      "x": 478,
-      "y": 2086,
+      "x": 1534,
+      "y": 2430,
       "width": 160,
       "height": 200
     },
@@ -8998,8 +8998,8 @@
         "width": 5,
         "depth": 5
       },
-      "x": 642,
-      "y": 2086,
+      "x": 1698,
+      "y": 2430,
       "width": 96,
       "height": 176
     },
@@ -9016,8 +9016,62 @@
         "width": 12,
         "depth": 9
       },
-      "x": 742,
-      "y": 2086,
+      "x": 1798,
+      "y": 2430,
+      "width": 144,
+      "height": 176
+    },
+    {
+      "id": "rose-cottage",
+      "anchor": [
+        80,
+        171
+      ],
+      "license": "MIT",
+      "source": "assets/source/architecture.mjs",
+      "category": "building",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      },
+      "x": 2,
+      "y": 2634,
+      "width": 160,
+      "height": 200
+    },
+    {
+      "id": "sail-loft",
+      "anchor": [
+        80,
+        171
+      ],
+      "license": "MIT",
+      "source": "assets/source/architecture.mjs",
+      "category": "building",
+      "footprint": {
+        "width": 15,
+        "depth": 15
+      },
+      "x": 166,
+      "y": 2634,
+      "width": 160,
+      "height": 200
+    },
+    {
+      "id": "fisher-cottage",
+      "anchor": [
+        72,
+        155
+      ],
+      "license": "MIT",
+      "source": "assets/source/architecture.mjs",
+      "category": "building",
+      "footprint": {
+        "width": 12,
+        "depth": 12
+      },
+      "x": 330,
+      "y": 2634,
       "width": 144,
       "height": 176
     },
@@ -9036,8 +9090,8 @@
         "width": 12,
         "depth": 12
       },
-      "x": 890,
-      "y": 2086,
+      "x": 478,
+      "y": 2634,
       "width": 128,
       "height": 176
     },
@@ -9050,8 +9104,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "landmark",
-      "x": 1022,
-      "y": 2086,
+      "x": 610,
+      "y": 2634,
       "width": 192,
       "height": 160
     },
@@ -9065,8 +9119,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "foliage",
       "fps": 1,
-      "x": 1218,
-      "y": 2086,
+      "x": 806,
+      "y": 2634,
       "width": 96,
       "height": 128
     },
@@ -9080,10 +9134,84 @@
       "source": "assets/source/sprites.mjs",
       "category": "foliage",
       "fps": 1,
-      "x": 1318,
-      "y": 2086,
+      "x": 906,
+      "y": 2634,
       "width": 96,
       "height": 128
+    },
+    {
+      "id": "tree-pine-0",
+      "anchor": [
+        48,
+        114
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "foliage",
+      "fps": 1,
+      "x": 1006,
+      "y": 2634,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "tree-pine-1",
+      "anchor": [
+        48,
+        114
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "foliage",
+      "fps": 1,
+      "x": 1106,
+      "y": 2634,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "tree-bloom-0",
+      "anchor": [
+        48,
+        114
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "foliage",
+      "fps": 1,
+      "x": 1206,
+      "y": 2634,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "tree-bloom-1",
+      "anchor": [
+        48,
+        114
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "foliage",
+      "fps": 1,
+      "x": 1306,
+      "y": 2634,
+      "width": 96,
+      "height": 128
+    },
+    {
+      "id": "driftwood",
+      "anchor": [
+        32,
+        68
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "prop",
+      "x": 1406,
+      "y": 2634,
+      "width": 64,
+      "height": 80
     },
     {
       "id": "rock",
@@ -9094,8 +9222,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1418,
-      "y": 2086,
+      "x": 1474,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9108,8 +9236,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1486,
-      "y": 2086,
+      "x": 1542,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9122,8 +9250,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1554,
-      "y": 2086,
+      "x": 1610,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9136,8 +9264,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1622,
-      "y": 2086,
+      "x": 1678,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9150,8 +9278,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1690,
-      "y": 2086,
+      "x": 1746,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9164,8 +9292,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1758,
-      "y": 2086,
+      "x": 1814,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9178,8 +9306,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1826,
-      "y": 2086,
+      "x": 1882,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9192,8 +9320,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1894,
-      "y": 2086,
+      "x": 1950,
+      "y": 2634,
       "width": 64,
       "height": 80
     },
@@ -9206,8 +9334,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 1962,
-      "y": 2086,
+      "x": 2,
+      "y": 2838,
       "width": 64,
       "height": 80
     },
@@ -9220,8 +9348,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 2,
-      "y": 2290,
+      "x": 70,
+      "y": 2838,
       "width": 64,
       "height": 80
     },
@@ -9234,8 +9362,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 70,
-      "y": 2290,
+      "x": 138,
+      "y": 2838,
       "width": 64,
       "height": 80
     },
@@ -9248,8 +9376,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 138,
-      "y": 2290,
+      "x": 206,
+      "y": 2838,
       "width": 64,
       "height": 80
     },
@@ -9262,8 +9390,8 @@
       "license": "MIT",
       "source": "assets/source/sprites.mjs",
       "category": "prop",
-      "x": 206,
-      "y": 2290,
+      "x": 274,
+      "y": 2838,
       "width": 64,
       "height": 80
     },
@@ -9312,8 +9440,8 @@
           ]
         ]
       },
-      "x": 274,
-      "y": 2290,
+      "x": 342,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9362,8 +9490,8 @@
           ]
         ]
       },
-      "x": 406,
-      "y": 2290,
+      "x": 474,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9412,8 +9540,8 @@
           ]
         ]
       },
-      "x": 538,
-      "y": 2290,
+      "x": 606,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9462,8 +9590,8 @@
           ]
         ]
       },
-      "x": 670,
-      "y": 2290,
+      "x": 738,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9512,8 +9640,8 @@
           ]
         ]
       },
-      "x": 802,
-      "y": 2290,
+      "x": 870,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9562,8 +9690,8 @@
           ]
         ]
       },
-      "x": 934,
-      "y": 2290,
+      "x": 1002,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9612,8 +9740,8 @@
           ]
         ]
       },
-      "x": 1066,
-      "y": 2290,
+      "x": 1134,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9662,8 +9790,8 @@
           ]
         ]
       },
-      "x": 1198,
-      "y": 2290,
+      "x": 1266,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9712,8 +9840,8 @@
           ]
         ]
       },
-      "x": 1330,
-      "y": 2290,
+      "x": 1398,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9762,8 +9890,8 @@
           ]
         ]
       },
-      "x": 1462,
-      "y": 2290,
+      "x": 1530,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9812,8 +9940,8 @@
           ]
         ]
       },
-      "x": 1594,
-      "y": 2290,
+      "x": 1662,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9862,8 +9990,8 @@
           ]
         ]
       },
-      "x": 1726,
-      "y": 2290,
+      "x": 1794,
+      "y": 2838,
       "width": 128,
       "height": 144
     },
@@ -9912,8 +10040,8 @@
           ]
         ]
       },
-      "x": 1858,
-      "y": 2290,
+      "x": 2,
+      "y": 2986,
       "width": 128,
       "height": 144
     },
@@ -9962,8 +10090,8 @@
           ]
         ]
       },
-      "x": 2,
-      "y": 2438,
+      "x": 134,
+      "y": 2986,
       "width": 128,
       "height": 144
     },
@@ -10012,8 +10140,8 @@
           ]
         ]
       },
-      "x": 134,
-      "y": 2438,
+      "x": 266,
+      "y": 2986,
       "width": 128,
       "height": 144
     },
@@ -10062,8 +10190,8 @@
           ]
         ]
       },
-      "x": 266,
-      "y": 2438,
+      "x": 398,
+      "y": 2986,
       "width": 128,
       "height": 144
     },
@@ -10077,8 +10205,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 2,
-      "x": 398,
-      "y": 2438,
+      "x": 530,
+      "y": 2986,
       "width": 40,
       "height": 32
     },
@@ -10092,8 +10220,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 2,
-      "x": 442,
-      "y": 2438,
+      "x": 574,
+      "y": 2986,
       "width": 40,
       "height": 32
     },
@@ -10107,8 +10235,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 2,
-      "x": 486,
-      "y": 2438,
+      "x": 618,
+      "y": 2986,
       "width": 40,
       "height": 32
     },
@@ -10122,8 +10250,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 2,
-      "x": 530,
-      "y": 2438,
+      "x": 662,
+      "y": 2986,
       "width": 40,
       "height": 32
     },
@@ -10137,8 +10265,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 5,
-      "x": 574,
-      "y": 2438,
+      "x": 706,
+      "y": 2986,
       "width": 32,
       "height": 24
     },
@@ -10152,8 +10280,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 4,
-      "x": 610,
-      "y": 2438,
+      "x": 742,
+      "y": 2986,
       "width": 24,
       "height": 16
     },
@@ -10167,8 +10295,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 5,
-      "x": 638,
-      "y": 2438,
+      "x": 770,
+      "y": 2986,
       "width": 32,
       "height": 24
     },
@@ -10182,8 +10310,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 4,
-      "x": 674,
-      "y": 2438,
+      "x": 806,
+      "y": 2986,
       "width": 24,
       "height": 16
     },
@@ -10197,8 +10325,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 5,
-      "x": 702,
-      "y": 2438,
+      "x": 834,
+      "y": 2986,
       "width": 32,
       "height": 24
     },
@@ -10212,8 +10340,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 4,
-      "x": 738,
-      "y": 2438,
+      "x": 870,
+      "y": 2986,
       "width": 24,
       "height": 16
     },
@@ -10227,8 +10355,8 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 5,
-      "x": 766,
-      "y": 2438,
+      "x": 898,
+      "y": 2986,
       "width": 32,
       "height": 24
     },
@@ -10242,10 +10370,84 @@
       "source": "assets/source/sprites.mjs",
       "category": "effect",
       "fps": 4,
-      "x": 802,
-      "y": 2438,
+      "x": 934,
+      "y": 2986,
       "width": 24,
       "height": 16
+    },
+    {
+      "id": "butterfly-0",
+      "anchor": [
+        8,
+        8
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "effect",
+      "fps": 6,
+      "x": 962,
+      "y": 2986,
+      "width": 16,
+      "height": 12
+    },
+    {
+      "id": "butterfly-1",
+      "anchor": [
+        8,
+        8
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "effect",
+      "fps": 6,
+      "x": 982,
+      "y": 2986,
+      "width": 16,
+      "height": 12
+    },
+    {
+      "id": "butterfly-2",
+      "anchor": [
+        8,
+        8
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "effect",
+      "fps": 6,
+      "x": 1002,
+      "y": 2986,
+      "width": 16,
+      "height": 12
+    },
+    {
+      "id": "butterfly-3",
+      "anchor": [
+        8,
+        8
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "effect",
+      "fps": 6,
+      "x": 1022,
+      "y": 2986,
+      "width": 16,
+      "height": 12
+    },
+    {
+      "id": "lamp-glow",
+      "anchor": [
+        24,
+        14
+      ],
+      "license": "MIT",
+      "source": "assets/source/sprites.mjs",
+      "category": "effect",
+      "x": 1042,
+      "y": 2986,
+      "width": 48,
+      "height": 28
     },
     {
       "id": "ripple-0",
@@ -10257,8 +10459,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 830,
-      "y": 2438,
+      "x": 1094,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10272,8 +10474,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 898,
-      "y": 2438,
+      "x": 1162,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10287,8 +10489,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 966,
-      "y": 2438,
+      "x": 1230,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10302,8 +10504,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1034,
-      "y": 2438,
+      "x": 1298,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10317,8 +10519,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1102,
-      "y": 2438,
+      "x": 1366,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10332,8 +10534,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1170,
-      "y": 2438,
+      "x": 1434,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10347,8 +10549,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1238,
-      "y": 2438,
+      "x": 1502,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10362,8 +10564,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1306,
-      "y": 2438,
+      "x": 1570,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10377,8 +10579,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1374,
-      "y": 2438,
+      "x": 1638,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10392,8 +10594,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1442,
-      "y": 2438,
+      "x": 1706,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10407,8 +10609,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1510,
-      "y": 2438,
+      "x": 1774,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10422,8 +10624,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1578,
-      "y": 2438,
+      "x": 1842,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10437,8 +10639,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1646,
-      "y": 2438,
+      "x": 1910,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10452,8 +10654,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1714,
-      "y": 2438,
+      "x": 1978,
+      "y": 2986,
       "width": 64,
       "height": 32
     },
@@ -10467,8 +10669,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1782,
-      "y": 2438,
+      "x": 2,
+      "y": 3134,
       "width": 64,
       "height": 32
     },
@@ -10482,8 +10684,8 @@
       "source": "PixelFX water/ring @5294518ce7c72e48b6100a744596e0acf57f2826; original palette/seed/adaptation",
       "category": "effect",
       "fps": 12,
-      "x": 1850,
-      "y": 2438,
+      "x": 70,
+      "y": 3134,
       "width": 64,
       "height": 32
     }
@@ -10505,5 +10707,5 @@
       "modifications": "Offline core export adapter; project palette, seed and frame encoder. No remote/API runtime."
     }
   ],
-  "atlasSha256": "82112aa5567434362f17d5b628cf834b03126fa22da9631b2f556adf793dfb98"
+  "atlasSha256": "2df9c9df96de2c2fc79c7dd60f528e8a3fd784a2faa8c00f73a8fdec18385914"
 }

@@ -1,3 +1,4 @@
+import { PlayControls } from "../ui/play-controls";
 import { resourceUrl } from "../data/resource-url";
 import { navigation } from "../data/navigation";
 import WORLD from "../../assets/source/world.json" with { type: "json" };
@@ -13,7 +14,13 @@ import {
   reel,
   type FishingState,
 } from "../activities/fishing";
-import { FISH } from "../data/content";
+import {
+  FISH,
+  SCENIC_SITES,
+  ERRANDS,
+  type ScenicId,
+  type ErrandId,
+} from "../data/content";
 import { project, unproject, depth, type Point } from "../world/projection";
 import {
   MAPS,
@@ -63,6 +70,8 @@ export class VoyageScene extends Phaser.Scene {
   private ripple!: Phaser.GameObjects.Image;
   private caughtImage!: Phaser.GameObjects.Image;
   private line!: Phaser.GameObjects.Graphics;
+  private butterflies: Phaser.GameObjects.Image[] = [];
+  private sunFx: Phaser.GameObjects.Image[] = [];
   private seaFx: Phaser.GameObjects.Image[] = [];
   private birds: Phaser.GameObjects.Image[] = [];
   private water!: Phaser.GameObjects.TileSprite;
@@ -70,6 +79,7 @@ export class VoyageScene extends Phaser.Scene {
   private wakeClock = 0;
   private wakeIndex = 0;
   private keys = new Set<string>();
+  private playControls?: PlayControls;
   private readonly nativeKeyDown = (event: KeyboardEvent) =>
     this.keyDown(event);
   private readonly nativeKeyUp = (event: KeyboardEvent) =>
@@ -308,6 +318,7 @@ export class VoyageScene extends Phaser.Scene {
         const id = p.kind === "tree" ? "tree-0" : p.kind,
           image = this.art(id, p.x, p.z + island.offsetZ);
         if (
+          Object.hasOwn(WORLD.buildings, p.kind) ||
           [
             "shop",
             "market-stall",
@@ -320,10 +331,22 @@ export class VoyageScene extends Phaser.Scene {
             "fishing-hut",
             "tree",
             "arch",
+            "bench",
           ].includes(p.kind)
         )
           this.covers.push(image);
-        if (p.kind === "tree") this.trees.push(image);
+        if (p.kind === "tree") {
+          const kind = Math.abs(p.x * 7 + p.z) % 3;
+          image.setData(
+            "species",
+            kind === 0 ? "pine" : kind === 1 ? "bloom" : "",
+          );
+          this.trees.push(image);
+        }
+        if (p.kind === "lamp")
+          this.art("lamp-glow", p.x, p.z + island.offsetZ)
+            .setBlendMode(Phaser.BlendModes.ADD)
+            .setAlpha(0.32);
       }
       for (const [i, p] of [
         [50, 10],
@@ -342,6 +365,34 @@ export class VoyageScene extends Phaser.Scene {
         this.seaFx.push(image);
       }
     }
+    for (const [x, z] of [
+      [-52, 104],
+      [-40, 105],
+      [-68, 89],
+    ])
+      this.art("driftwood", x, z);
+    // Fixed, sparse glints reflect the afternoon sun on open water only.
+    for (let i = 0; i < 36; i++) {
+      const x = 70 + (i % 6) * 8,
+        z = -15 - Math.floor(i / 6) * 65;
+      if (groundAt(x, z)) continue;
+      const glint = this.art(`glint-${i % 4}`, x, z, -49999).setData(
+        "phase",
+        i * 0.7,
+      );
+      this.sunFx.push(glint);
+    }
+    for (const [x, z] of [
+      [-44, 10],
+      [-86, 67],
+      [-113, 18],
+      [20, -74],
+      [-32, -322],
+      [-69, -297],
+    ])
+      this.butterflies.push(
+        this.art("butterfly-0", x, z, 12000).setData("home", { x, z }),
+      );
     for (const boat of WORLD.decorativeBoats)
       this.art(
         `boat-${boat.direction}-0`,
@@ -386,6 +437,7 @@ export class VoyageScene extends Phaser.Scene {
     window.addEventListener("keyup", this.nativeKeyUp);
     this.game.events.on(Phaser.Core.Events.BLUR, () => {
       this.keys.clear();
+      this.playControls?.clear();
       this.locomotion.reset();
     });
     this.input.on(
@@ -410,8 +462,12 @@ export class VoyageScene extends Phaser.Scene {
       const world = this.cameras.main.getWorldPoint(p.x, p.y);
       this.registry.set("lastPick", pickSurface(world.x, world.y));
     });
+    if (new URLSearchParams(location.search).get("controls") === "1")
+      this.playControls = new PlayControls((id) => void this.action(id));
     this.view.onOpen = () => {
+      this.playControls?.clear();
       this.keys.clear();
+      this.playControls?.clear();
       this.locomotion.reset();
     };
     this.view.onAction = (action, value) => {
@@ -482,10 +538,10 @@ export class VoyageScene extends Phaser.Scene {
       screenActors: [this.rowan, this.passenger, ...this.personImages.values()]
         .filter((i) => i.visible)
         .map((i) => ({
-          x: (i.x - this.cameras.main.worldView.x - 16) * this.zoom,
-          y: (i.y - this.cameras.main.worldView.y - 63) * this.zoom,
-          width: 32 * this.zoom,
-          height: 64 * this.zoom,
+          x: (i.x - this.cameras.main.worldView.x - 12) * this.zoom,
+          y: (i.y - this.cameras.main.worldView.y - 38) * this.zoom,
+          width: 24 * this.zoom,
+          height: 39 * this.zoom,
         })),
       locomotion: this.locomotion.metrics(),
       gangway: this.gangway
@@ -564,6 +620,15 @@ export class VoyageScene extends Phaser.Scene {
         ? "A first journey. A shared memory. A little saved for tomorrow."
         : "A first journey. A little saved for tomorrow.";
   }
+  private nearPerson(id: string) {
+    const p = this.session.state.player,
+      person = this.people.persons.find((n) => n.id === id && n.visible);
+    return (
+      p.mode === "walk" &&
+      person?.point.island === p.island &&
+      Math.hypot(p.x - person.point.x, p.z - person.point.z) < 7
+    );
+  }
   private target(): Target | null {
     const s = this.session.state,
       p = s.player;
@@ -602,6 +667,21 @@ export class VoyageScene extends Phaser.Scene {
         if (distance < 5)
           candidates.push({ id: place.id, name: place.name, distance });
       }
+    for (const [site, place] of Object.entries(SCENIC_SITES)) {
+      if (
+        site === "quiet-shore" ||
+        site === "shell-arch" ||
+        place.island !== p.island
+      )
+        continue;
+      const distance = Math.hypot(p.x - place.x, p.z - place.z);
+      if (distance < 6)
+        candidates.push({
+          id: `scenic-${site}`,
+          name: place.name,
+          distance: distance + 0.5,
+        });
+    }
     return candidates.sort((a, b) => a.distance - b.distance)[0] ?? null;
   }
   private hud() {
@@ -625,16 +705,16 @@ export class VoyageScene extends Phaser.Scene {
         35,
         Math.min(
           this.scale.height - 25,
-          (this.rowan.y - camera.worldView.y) * camera.zoom - 74 * camera.zoom,
+          (this.rowan.y - camera.worldView.y) * camera.zoom - 49 * camera.zoom,
         ),
       ),
       [this.rowan, this.passenger, ...this.personImages.values()]
         .filter((image) => image.visible)
         .map((image) => ({
-          x: (image.x - camera.worldView.x - 16) * camera.zoom,
-          y: (image.y - camera.worldView.y - 63) * camera.zoom,
-          width: 32 * camera.zoom,
-          height: 64 * camera.zoom,
+          x: (image.x - camera.worldView.x - 12) * camera.zoom,
+          y: (image.y - camera.worldView.y - 38) * camera.zoom,
+          width: 24 * camera.zoom,
+          height: 39 * camera.zoom,
         })),
     );
     this.view.update(
@@ -649,7 +729,7 @@ export class VoyageScene extends Phaser.Scene {
           ? "Mira is bringing her sketchbook…"
           : (target?.name ??
             (s.player.mode === "boat"
-              ? "Sail · A / D steer · S slow"
+              ? "W sail · A / D steer · S brake / reverse"
               : "Explore the waterfront")),
       !waiting && Boolean(target),
     );
@@ -840,6 +920,83 @@ export class VoyageScene extends Phaser.Scene {
       }
       return;
     }
+    const workPerson: Record<string, string> = {
+      "work-ellis": "ellis",
+      "work-nessa": "nessa",
+      "work-seller": "seller",
+      "work-mira": "mira",
+    };
+    if (workPerson[action]) {
+      if (this.nearPerson(workPerson[action]))
+        this.view.dialogue(conversation(action.replace("work-", "cozy-"), s));
+      return;
+    }
+    const errands: Record<
+      string,
+      { errand: ErrandId; person: string; finish: boolean; menu: string }
+    > = {
+      "accept-beacon": {
+        errand: "beacon",
+        person: "ellis",
+        finish: false,
+        menu: "cozy-ellis",
+      },
+      "finish-beacon": {
+        errand: "beacon",
+        person: "",
+        finish: true,
+        menu: "scenic-beacon",
+      },
+      "accept-tide-notes": {
+        errand: "tideNotes",
+        person: "nessa",
+        finish: false,
+        menu: "cozy-nessa",
+      },
+      "finish-tide-notes": {
+        errand: "tideNotes",
+        person: "nessa",
+        finish: true,
+        menu: "cozy-nessa",
+      },
+      "accept-market-order": {
+        errand: "marketOrder",
+        person: "seller",
+        finish: false,
+        menu: "cozy-seller",
+      },
+      "finish-market-order": {
+        errand: "marketOrder",
+        person: "seller",
+        finish: true,
+        menu: "cozy-seller",
+      },
+    };
+    const errand = errands[action];
+    if (errand) {
+      if (errand.person && !this.nearPerson(errand.person)) return;
+      const before = s.wallet;
+      this.session.dispatch({
+        type: errand.finish ? "COMPLETE_ERRAND" : "ACCEPT_ERRAND",
+        errand: errand.errand,
+      });
+      const earned = this.session.state.wallet - before;
+      this.view.dialogue(conversation(errand.menu, this.session.state));
+      if (earned > 0) {
+        this.audio.sfx("job");
+        this.view.toast(
+          `${ERRANDS[errand.errand].title} · ${earned} coins earned.`,
+        );
+      } else if (!errand.finish)
+        this.view.toast("Added to your journal. There’s no hurry.");
+      return;
+    }
+    if (action === "share-sketches") {
+      if (!this.nearPerson("mira")) return;
+      this.session.dispatch({ type: "SHARE_SKETCHES" });
+      this.view.dialogue(conversation("cozy-mira", this.session.state));
+      return;
+    }
     if (action === "accept") {
       this.session.dispatch({ type: "ACCEPT_DELIVERY" });
       this.view.close();
@@ -974,12 +1131,22 @@ export class VoyageScene extends Phaser.Scene {
       }
       return;
     }
+    if (target.id.startsWith("scenic-")) {
+      this.session.dispatch({
+        type: "DISCOVER_SCENIC",
+        site: target.id.slice(7) as ScenicId,
+      });
+      this.view.dialogue(conversation(target.id, this.session.state));
+      return;
+    }
     if (target.id === "home") {
+      this.session.dispatch({ type: "DISCOVER_SCENIC", site: "quiet-shore" });
       this.session.dispatch({ type: "SEE_HOME" });
       this.view.home(this.session.state);
       return;
     }
     if (target.id === "arch") {
+      this.session.dispatch({ type: "DISCOVER_SCENIC", site: "shell-arch" });
       this.view.dialogue({
         speaker: "The shell arch",
         role: "SALTGLASS OVERLOOK",
@@ -1003,7 +1170,7 @@ export class VoyageScene extends Phaser.Scene {
         );
       });
     if (
-      (s.player.mode === "boat" && this.speed < 0.6) ||
+      (s.player.mode === "boat" && Math.abs(this.speed) < 0.6) ||
       (s.player.mode === "walk" && atPier)
     ) {
       let point: Point | undefined;
@@ -1027,6 +1194,7 @@ export class VoyageScene extends Phaser.Scene {
         return;
       }
       this.keys.clear();
+      this.playControls?.clear();
       this.locomotion.reset();
       this.game.canvas.focus();
       this.speed = 0;
@@ -1045,6 +1213,7 @@ export class VoyageScene extends Phaser.Scene {
   }
   private cancelFishing(message = true) {
     this.keys.clear();
+    this.playControls?.clear();
     this.fish = undefined;
     this.view.clearFishing();
     this.ripple.setVisible(false);
@@ -1168,13 +1337,37 @@ export class VoyageScene extends Phaser.Scene {
         .setPosition(Math.round(foot.x), Math.round(foot.y - 3))
         .setDepth(vesselDepth + 2);
     }
+    for (const [i, butterfly] of this.butterflies.entries()) {
+      const home = butterfly.getData("home") as Point;
+      const x = home.x + Math.sin(visual * 0.35 + i * 2) * 4,
+        z = home.z + Math.cos(visual * 0.42 + i) * 3;
+      const q = project(x, z);
+      this.setFrame(butterfly, `butterfly-${Math.floor(visual * 6 + i) % 4}`);
+      butterfly.setPosition(
+        Math.round(q.x),
+        Math.round(
+          q.y - elevationAt(x, z) - 12 - Math.sin(visual * 1.3 + i) * 3,
+        ),
+      );
+    }
+    for (const glint of this.sunFx) {
+      const t = visual * 0.65 + Number(glint.getData("phase"));
+      glint.setAlpha(Math.max(0, Math.sin(t)) * 0.65);
+      this.setFrame(
+        glint,
+        `glint-${Math.floor(visual * 2 + Number(glint.getData("phase"))) % 4}`,
+      );
+    }
     for (const tree of this.trees)
-      this.setFrame(tree, `tree-${Math.floor(visual) % 2}`);
+      this.setFrame(
+        tree,
+        `tree-${tree.getData("species") ? tree.getData("species") + "-" : ""}${Math.floor(visual) % 2}`,
+      );
     for (const image of this.covers) {
       const bounds = image.getBounds();
       image.setAlpha(
         image.depth > this.rowan.depth &&
-          bounds.contains(this.rowan.x, this.rowan.y - 30)
+          bounds.contains(this.rowan.x, this.rowan.y - 18)
           ? 0.42
           : 1,
       );
@@ -1238,6 +1431,7 @@ export class VoyageScene extends Phaser.Scene {
     }
     if (!audioStatus.error) this.lastAudioError = "";
     const paused = this.view.open || !this.session.started;
+    this.playControls?.setPaused(paused);
     if (this.session.started)
       this.audio.update(
         this.session.state.settings,
@@ -1259,11 +1453,27 @@ export class VoyageScene extends Phaser.Scene {
     if (!paused && !this.fish && !this.gangway) {
       const s = this.session.state,
         h =
-          Number(this.keys.has("d") || this.keys.has("arrowright")) -
-          Number(this.keys.has("a") || this.keys.has("arrowleft")),
+          Number(
+            this.keys.has("d") ||
+              this.playControls?.keys.has("d") ||
+              this.keys.has("arrowright"),
+          ) -
+          Number(
+            this.keys.has("a") ||
+              this.playControls?.keys.has("a") ||
+              this.keys.has("arrowleft"),
+          ),
         v =
-          Number(this.keys.has("s") || this.keys.has("arrowdown")) -
-          Number(this.keys.has("w") || this.keys.has("arrowup"));
+          Number(
+            this.keys.has("s") ||
+              this.playControls?.keys.has("s") ||
+              this.keys.has("arrowdown"),
+          ) -
+          Number(
+            this.keys.has("w") ||
+              this.playControls?.keys.has("w") ||
+              this.keys.has("arrowup"),
+          );
       if (s.player.mode === "walk") {
         const moved = this.locomotion.update(s.player, h, v, dt);
         walking = moved.travel > 0.00001;
@@ -1287,7 +1497,7 @@ export class VoyageScene extends Phaser.Scene {
         if (r.blocked && this.elapsed - this.blockedToast > 6) {
           this.blockedToast = this.elapsed;
           this.view.toast(
-            "Give the hull some sea room. Ease forward before turning, or E to tie up near a pier.",
+            "Give the hull some sea room. S eases astern; W leaves the berth. E ties up near a pier.",
           );
         }
       }
@@ -1307,11 +1517,16 @@ export class VoyageScene extends Phaser.Scene {
         .setVisible(true)
         .setPosition(Math.round(p.x), Math.round(p.y));
       this.setFrame(this.ripple, `ripple-${Math.floor(this.elapsed * 8) % 16}`);
+      // Attach to the visible compact rod tip, including its facing and pose.
+      const pose = String(this.rowan.frame.name).split("-"),
+        left = pose[1] === "w" || pose[1] === "n",
+        tipX = this.rowan.x + (left ? -16 : 16),
+        tipY = this.rowan.y - 29 - Number(pose[3] ?? 0);
       this.line
         .clear()
         .lineStyle(1, 0xd6bd87, 0.8)
         .beginPath()
-        .moveTo(this.rowan.x + 5, this.rowan.y - 28)
+        .moveTo(tipX, tipY)
         .lineTo(p.x, p.y)
         .strokePath();
     } else this.line.clear();
@@ -1337,14 +1552,14 @@ export class VoyageScene extends Phaser.Scene {
     if (
       !paused &&
       s.player.mode === "boat" &&
-      this.speed > 0.7 &&
+      Math.abs(this.speed) > 0.7 &&
       !s.settings.reducedMotion
     ) {
       this.wakeClock += dt;
       if (this.wakeClock > 0.3) {
         this.wakeClock = 0;
         const w = this.wakes[this.wakeIndex++ % this.wakes.length],
-          p = deckSeat(s.boat, -10, 0),
+          p = deckSeat(s.boat, this.speed < 0 ? 10 : -10, 0),
           screen = project(p.x, p.z);
         w.age = 0;
         w.image
@@ -1404,6 +1619,7 @@ export class VoyageScene extends Phaser.Scene {
     this.session.autosave();
   }
   dispose() {
+    this.playControls?.dispose();
     window.removeEventListener("keydown", this.nativeKeyDown);
     window.removeEventListener("keyup", this.nativeKeyUp);
     clearTimeout(this.bootTimer);

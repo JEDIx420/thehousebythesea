@@ -1,3 +1,9 @@
+## Cozy coast creator checkpoint — 29 November 2026
+
+Current work expands the two inhabited islands with compact cute characters, three new house silhouettes, gardens/beach walks, varied trees and warmer directional light. The first-dock steering trap is fixed with collision-checked berth assistance and slow reverse (S brakes then backs up). Optional visible arrow controls use real gameplay input: add `?controls=1` to the preview.
+
+[Checkpoint scope](docs/cozy-checkpoints.md) · [current results](docs/progress.md) · [before/after and test evidence](docs/evidence/cozy/README.md). Ask Ellis for lantern work, Nessa about tide notes, Tomas about the supper order, and Mira about her next page. Inspect scenic places with E; the journal keeps jobs and discoveries. These optional activities preserve the original parcel, fishing and outing and extend existing saves. New archipelago islands and construction are outside this increment.
+
 # The House by the Sea — pixel First Voyage
 
 A Phaser/TypeScript pixel-isometric reboot implementing [PR #6's direction](docs/pixel-isometric-reboot.md). Only **Havenport ↔ Saltglass Bay** is built. Rowan owns his first boat, earns a living, meets Mira on her own creative path, and starts saving for a beach home. Main and earlier3D PRs remain untouched.

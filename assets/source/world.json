@@ -24,11 +24,13 @@
       [47, 23],
       [36, 38],
       [22, 58],
-      [-5, 76],
-      [-42, 82],
-      [-77, 59],
-      [-94, 23],
-      [-103, -4]
+      [4, 94],
+      [-28, 112],
+      [-67, 111],
+      [-103, 86],
+      [-128, 48],
+      [-130, 8],
+      [-117, -25]
     ],
     "grass": [
       [-89, -27],
@@ -42,10 +44,13 @@
       [28, -2],
       [30, 19],
       [18, 45],
-      [-9, 62],
-      [-40, 67],
-      [-65, 46],
-      [-81, 12]
+      [-16, 84],
+      [-45, 96],
+      [-76, 92],
+      [-103, 67],
+      [-114, 39],
+      [-116, 6],
+      [-92, -13]
     ],
     "paths": [
       [
@@ -114,6 +119,31 @@
         [-18, -36],
         [-18, -26],
         [-28, -24]
+      ],
+      [
+        [-53, 57],
+        [-67, 65],
+        [-84, 67],
+        [-99, 58],
+        [-111, 42],
+        [-114, 18],
+        [-106, -3],
+        [-105, -18],
+        [-88, -22],
+        [-70, -20]
+      ],
+      [
+        [-67, 65],
+        [-57, 79],
+        [-43, 92],
+        [-24, 94],
+        [-10, 82],
+        [-9, 60]
+      ],
+      [
+        [-84, 67],
+        [-87, 52],
+        [-87, 46]
       ]
     ],
     "dock": {
@@ -143,7 +173,7 @@
         "z": 34
       },
       {
-        "kind": "hut",
+        "kind": "sail-loft",
         "x": 42,
         "z": 23
       },
@@ -153,7 +183,7 @@
         "z": 10
       },
       {
-        "kind": "cottage",
+        "kind": "rose-cottage",
         "x": -62,
         "z": 49
       },
@@ -370,6 +400,69 @@
         "x": 44,
         "z": 20,
         "solid": 2
+      },
+      {
+        "kind": "rose-cottage",
+        "x": -89,
+        "z": 44
+      },
+      {
+        "kind": "bench",
+        "x": -84,
+        "z": 73
+      },
+      {
+        "kind": "bench",
+        "x": -38,
+        "z": 98
+      },
+      {
+        "kind": "tree",
+        "x": -119,
+        "z": 28,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -120,
+        "z": 52,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -109,
+        "z": 73,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -94,
+        "z": 83,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -79,
+        "z": 97,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -59,
+        "z": 91,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -105,
+        "z": 8,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -101,
+        "z": -13,
+        "solid": 1.2
       }
     ],
     "id": "havenport",
@@ -401,7 +494,8 @@
           [-48, -44],
           [-77, -54],
           [-90, -68]
-        ]
+        ],
+        "material": "garden-stone"
       }
     ],
     "ramps": [
@@ -415,24 +509,84 @@
     ],
     "districts": [
       {
-        "name": "Havenport · working harbour",
+        "name": "Havenport \u00b7 working harbour",
         "rect": [30, -20, 60, 17]
       },
       {
-        "name": "Havenport · market square",
+        "name": "Havenport \u00b7 market square",
         "rect": [4, -7, 30, 35]
       },
       {
-        "name": "Havenport · garden street",
+        "name": "Havenport \u00b7 garden street",
         "rect": [-80, -15, -30, 58]
       },
       {
-        "name": "Havenport · lighthouse meadow",
+        "name": "Havenport \u00b7 lighthouse meadow",
         "rect": [-92, -108, -3, -40]
       },
       {
-        "name": "Havenport · the quiet shore",
+        "name": "Havenport \u00b7 the quiet shore",
         "rect": [0, -88, 32, -40]
+      },
+      {
+        "name": "Havenport \u00b7 rose gardens and south beach",
+        "rect": [-125, 38, -20, 108]
+      }
+    ],
+    "landscapes": [
+      {
+        "kind": "wildflower",
+        "polygon": [
+          [-84, -86],
+          [-61, -101],
+          [-29, -98],
+          [-13, -77],
+          [-29, -65],
+          [-61, -68]
+        ]
+      },
+      {
+        "kind": "garden",
+        "polygon": [
+          [-105, 46],
+          [-85, 39],
+          [-73, 48],
+          [-74, 72],
+          [-95, 79],
+          [-110, 62]
+        ]
+      },
+      {
+        "kind": "woodland",
+        "polygon": [
+          [-123, 4],
+          [-98, -17],
+          [-87, 2],
+          [-97, 47],
+          [-118, 58]
+        ]
+      },
+      {
+        "kind": "meadow",
+        "polygon": [
+          [-82, 80],
+          [-63, 72],
+          [-26, 82],
+          [-14, 99],
+          [-48, 107],
+          [-73, 99]
+        ]
+      },
+      {
+        "kind": "paved",
+        "polygon": [
+          [0, 5],
+          [18, 0],
+          [31, 10],
+          [28, 31],
+          [7, 35],
+          [-3, 23]
+        ]
       }
     ]
   },
@@ -457,10 +611,12 @@
       [43, 14],
       [41, 25],
       [21, 43],
-      [-7, 49],
-      [-35, 41],
-      [-60, 22],
-      [-76, 0]
+      [4, 65],
+      [-29, 74],
+      [-62, 61],
+      [-91, 37],
+      [-100, 9],
+      [-91, -20]
     ],
     "grass": [
       [-60, -23],
@@ -471,10 +627,13 @@
       [23, -36],
       [27, -9],
       [29, 12],
-      [13, 29],
-      [-8, 35],
-      [-32, 28],
-      [-52, 9]
+      [20, 38],
+      [-2, 54],
+      [-30, 59],
+      [-62, 46],
+      [-80, 25],
+      [-84, 1],
+      [-65, -16]
     ],
     "paths": [
       [
@@ -519,6 +678,22 @@
         [25, 24],
         [29, 30],
         [16, 38]
+      ],
+      [
+        [-58, 16],
+        [-67, 29],
+        [-69, 43],
+        [-57, 52],
+        [-37, 57],
+        [-19, 54],
+        [-7, 42]
+      ],
+      [
+        [-69, 43],
+        [-83, 28],
+        [-86, 9],
+        [-73, -5],
+        [-61, 2]
       ]
     ],
     "dock": {
@@ -543,7 +718,7 @@
         "z": 11
       },
       {
-        "kind": "fishing-hut",
+        "kind": "fisher-cottage",
         "x": -43,
         "z": 7
       },
@@ -706,6 +881,57 @@
         "kind": "tidepool",
         "x": 23,
         "z": 37
+      },
+      {
+        "kind": "bench",
+        "x": -62,
+        "z": 54
+      },
+      {
+        "kind": "tidepool",
+        "x": -79,
+        "z": 38
+      },
+      {
+        "kind": "tidepool",
+        "x": -76,
+        "z": 44
+      },
+      {
+        "kind": "tree",
+        "x": -90,
+        "z": 15,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -88,
+        "z": 34,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -75,
+        "z": 53,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -51,
+        "z": 62,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -29,
+        "z": 66,
+        "solid": 1.2
+      },
+      {
+        "kind": "tree",
+        "x": -84,
+        "z": -3,
+        "solid": 1.2
       }
     ],
     "safe": {
@@ -726,7 +952,8 @@
           [4, -31],
           [-25, -31],
           [-48, -44]
-        ]
+        ],
+        "material": "coastal-strata"
       }
     ],
     "ramps": [
@@ -740,20 +967,59 @@
     ],
     "districts": [
       {
-        "name": "Saltglass · the tide pools",
+        "name": "Saltglass \u00b7 the tide pools",
         "rect": [4, 28, 36, 49]
       },
       {
-        "name": "Saltglass · net-mending quay",
+        "name": "Saltglass \u00b7 net-mending quay",
         "rect": [25, -20, 65, 15]
       },
       {
-        "name": "Saltglass · sheltered cove",
+        "name": "Saltglass \u00b7 sheltered cove",
         "rect": [-60, -12, 25, 38]
       },
       {
-        "name": "Saltglass · shell cliffs",
+        "name": "Saltglass \u00b7 shell cliffs",
         "rect": [-52, -78, 22, -30]
+      },
+      {
+        "name": "Saltglass \u00b7 western pool walk",
+        "rect": [-97, 20, -20, 70]
+      }
+    ],
+    "landscapes": [
+      {
+        "kind": "heath",
+        "polygon": [
+          [-45, -65],
+          [-27, -71],
+          [-5, -65],
+          [14, -53],
+          [8, -39],
+          [-25, -36],
+          [-44, -49]
+        ]
+      },
+      {
+        "kind": "woodland",
+        "polygon": [
+          [-92, 0],
+          [-74, -8],
+          [-68, 17],
+          [-79, 34],
+          [-92, 25]
+        ]
+      },
+      {
+        "kind": "wildflower",
+        "polygon": [
+          [-76, 39],
+          [-59, 42],
+          [-37, 50],
+          [-27, 64],
+          [-52, 64],
+          [-73, 53]
+        ]
       }
     ]
   },
@@ -793,6 +1059,18 @@
     "net-shed": {
       "width": 12,
       "depth": 9
+    },
+    "rose-cottage": {
+      "width": 15,
+      "depth": 15
+    },
+    "sail-loft": {
+      "width": 15,
+      "depth": 15
+    },
+    "fisher-cottage": {
+      "width": 12,
+      "depth": 12
     }
   },
   "buildingOrigin": "front corner; local x/z extend negative; units logical world",
@@ -818,7 +1096,7 @@
     {
       "id": "ellis",
       "actor": "ellis",
-      "name": "Ellis · harbourmaster",
+      "name": "Ellis \u00b7 harbourmaster",
       "island": "havenport",
       "x": 44,
       "z": 3
@@ -826,7 +1104,7 @@
     {
       "id": "mira",
       "actor": "mira",
-      "name": "Mira · coastal illustrator",
+      "name": "Mira \u00b7 coastal illustrator",
       "island": "havenport",
       "x": 35,
       "z": -12
@@ -834,7 +1112,7 @@
     {
       "id": "seller",
       "actor": "tomas",
-      "name": "Tomas · fish market",
+      "name": "Tomas \u00b7 fish market",
       "island": "havenport",
       "x": 25,
       "z": 18
@@ -842,7 +1120,7 @@
     {
       "id": "nessa",
       "actor": "nessa",
-      "name": "Nessa · Saltglass fisher",
+      "name": "Nessa \u00b7 Saltglass fisher",
       "island": "saltglass-bay",
       "x": 44,
       "z": 3

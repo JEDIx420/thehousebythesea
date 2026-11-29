@@ -4,6 +4,9 @@ import {
   gardenHouse,
   beacon,
   netShed,
+  roseCottage,
+  sailLoft,
+  fisherCottage,
 } from "../assets/source/architecture.mjs";
 import { portrait } from "../assets/source/portraits.mjs";
 import fs from "node:fs";
@@ -159,6 +162,9 @@ export function makeFrames() {
     ["garden-house", gardenHouse(), [80, 171]],
     ["beacon", beacon(), [48, 156]],
     ["net-shed", netShed(), [72, 155]],
+    ["rose-cottage", roseCottage(), [80, 171]],
+    ["sail-loft", sailLoft(), [80, 171]],
+    ["fisher-cottage", fisherCottage(), [72, 155]],
   ])
     add(id, image, anchor, {
       category: "building",
@@ -176,7 +182,14 @@ export function makeFrames() {
   add("arch", art.arch(), [96, 139], { category: "landmark" });
   for (let i = 0; i < 2; i++)
     add(`tree-${i}`, art.tree(i), [48, 114], { category: "foliage", fps: 1 });
+  for (const species of ["pine", "bloom"])
+    for (let i = 0; i < 2; i++)
+      add(`tree-${species}-${i}`, art.coastalTree(species, i), [48, 114], {
+        category: "foliage",
+        fps: 1,
+      });
   for (const kind of [
+    "driftwood",
     "rock",
     "pot",
     "crate",
@@ -210,6 +223,22 @@ export function makeFrames() {
     add(`gull-${i}`, art.gull(i), [16, 16], { category: "effect", fps: 5 });
     add(`glint-${i}`, art.glint(i), [12, 8], { category: "effect", fps: 4 });
   }
+  for (let frame = 0; frame < 4; frame++) {
+    const butterfly = new PixelCanvas(16, 12);
+    const spread = [3, 2, 1, 2][frame];
+    butterfly.ellipse(6 - spread, 5, spread, 3, P.coralLight);
+    butterfly.ellipse(8 + spread, 5, spread, 3, P.gold);
+    butterfly.line(7, 4, 7, 8, P.woodDark);
+    butterfly.pixel(6 - spread, 4, P.cream);
+    add(`butterfly-${frame}`, butterfly, [8, 8], {
+      category: "effect",
+      fps: 6,
+    });
+  }
+  const glow = new PixelCanvas(48, 28);
+  glow.ellipse(24, 14, 23, 13, [255, 211, 118, 72]);
+  glow.ellipse(24, 14, 14, 8, [255, 224, 157, 72]);
+  add("lamp-glow", glow, [24, 14], { category: "effect" });
   const C = [
     P.deep,
     P.sea,
@@ -350,6 +379,9 @@ export function contacts(frames) {
               "garden-house",
               "beacon",
               "net-shed",
+              "rose-cottage",
+              "sail-loft",
+              "fisher-cottage",
               "cafe",
               "hut",
               "cottage",

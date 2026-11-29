@@ -1040,19 +1040,43 @@
     "y": 237
   },
   {
-    "id": "fishing-hut",
+    "id": "rose-cottage",
     "page": 4,
-    "width": 128,
-    "height": 176,
+    "width": 160,
+    "height": 200,
     "x": 604,
     "y": 237
+  },
+  {
+    "id": "sail-loft",
+    "page": 5,
+    "width": 160,
+    "height": 200,
+    "x": 12,
+    "y": 12
+  },
+  {
+    "id": "fisher-cottage",
+    "page": 5,
+    "width": 144,
+    "height": 176,
+    "x": 184,
+    "y": 12
+  },
+  {
+    "id": "fishing-hut",
+    "page": 5,
+    "width": 128,
+    "height": 176,
+    "x": 340,
+    "y": 12
   },
   {
     "id": "arch",
     "page": 5,
     "width": 192,
     "height": 160,
-    "x": 12,
+    "x": 480,
     "y": 12
   },
   {
@@ -1060,7 +1084,7 @@
     "page": 5,
     "width": 96,
     "height": 128,
-    "x": 216,
+    "x": 684,
     "y": 12
   },
   {
@@ -1068,199 +1092,199 @@
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 324,
-    "y": 12
+    "x": 12,
+    "y": 237
   },
   {
     "id": "pot",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 400,
-    "y": 12
+    "x": 88,
+    "y": 237
   },
   {
     "id": "crate",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 476,
-    "y": 12
+    "x": 164,
+    "y": 237
   },
   {
     "id": "lamp",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 552,
-    "y": 12
+    "x": 240,
+    "y": 237
   },
   {
     "id": "tidepool",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 628,
-    "y": 12
+    "x": 316,
+    "y": 237
   },
   {
     "id": "bollard",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 704,
-    "y": 12
+    "x": 392,
+    "y": 237
   },
   {
     "id": "bench",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 12,
-    "y": 197
+    "x": 468,
+    "y": 237
   },
   {
     "id": "sign",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 88,
-    "y": 197
+    "x": 544,
+    "y": 237
   },
   {
     "id": "net",
     "page": 5,
     "width": 64,
     "height": 80,
-    "x": 164,
-    "y": 197
+    "x": 620,
+    "y": 237
   },
   {
     "id": "boat-0-0",
     "page": 5,
     "width": 128,
     "height": 144,
-    "x": 240,
-    "y": 197
+    "x": 12,
+    "y": 342
   },
   {
     "id": "boat-1-0",
     "page": 5,
     "width": 128,
     "height": 144,
-    "x": 380,
-    "y": 197
+    "x": 152,
+    "y": 342
   },
   {
     "id": "boat-2-0",
     "page": 5,
     "width": 128,
     "height": 144,
-    "x": 520,
-    "y": 197
+    "x": 292,
+    "y": 342
   },
   {
     "id": "boat-3-0",
     "page": 5,
     "width": 128,
     "height": 144,
-    "x": 660,
-    "y": 197
+    "x": 432,
+    "y": 342
   },
   {
     "id": "boat-4-0",
     "page": 5,
     "width": 128,
     "height": 144,
-    "x": 12,
-    "y": 366
+    "x": 572,
+    "y": 342
   },
   {
     "id": "boat-5-0",
-    "page": 5,
+    "page": 6,
     "width": 128,
     "height": 144,
-    "x": 152,
-    "y": 366
+    "x": 12,
+    "y": 12
   },
   {
     "id": "boat-6-0",
-    "page": 5,
+    "page": 6,
     "width": 128,
     "height": 144,
-    "x": 292,
-    "y": 366
+    "x": 152,
+    "y": 12
   },
   {
     "id": "boat-7-0",
-    "page": 5,
+    "page": 6,
     "width": 128,
     "height": 144,
-    "x": 432,
-    "y": 366
+    "x": 292,
+    "y": 12
   },
   {
     "id": "fish-sardine-0",
-    "page": 5,
+    "page": 6,
     "width": 40,
     "height": 32,
-    "x": 572,
-    "y": 366
+    "x": 432,
+    "y": 12
   },
   {
     "id": "fish-bream-0",
-    "page": 5,
+    "page": 6,
     "width": 40,
     "height": 32,
-    "x": 639,
-    "y": 366
+    "x": 499,
+    "y": 12
   },
   {
     "id": "gull-0",
-    "page": 5,
+    "page": 6,
     "width": 32,
     "height": 24,
-    "x": 698,
-    "y": 366
+    "x": 558,
+    "y": 12
   },
   {
     "id": "glint-2",
-    "page": 5,
+    "page": 6,
     "width": 24,
     "height": 16,
-    "x": 742,
-    "y": 366
+    "x": 602,
+    "y": 12
   },
   {
     "id": "ripple-0",
-    "page": 5,
+    "page": 6,
     "width": 64,
     "height": 32,
-    "x": 12,
-    "y": 535
+    "x": 641,
+    "y": 12
   },
   {
     "id": "ripple-4",
-    "page": 5,
+    "page": 6,
     "width": 64,
     "height": 32,
-    "x": 88,
-    "y": 535
+    "x": 717,
+    "y": 12
   },
   {
     "id": "ripple-8",
-    "page": 5,
+    "page": 6,
     "width": 64,
     "height": 32,
-    "x": 164,
-    "y": 535
+    "x": 12,
+    "y": 181
   },
   {
     "id": "ripple-12",
-    "page": 5,
+    "page": 6,
     "width": 64,
     "height": 32,
-    "x": 240,
-    "y": 535
+    "x": 88,
+    "y": 181
   }
 ]

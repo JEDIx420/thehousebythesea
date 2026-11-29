@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import { initialState, reduce } from "../state/game";
+import { initialState, reduce, type BoatCheckpoint } from "../state/game";
 import { board, disembark, moveFoot, moveVessel } from "./movement";
 import {
   MAPS,
@@ -27,8 +27,16 @@ it("keeps both docks, canonical hull and recovery checkpoints valid", () => {
 });
 it("cannot walk into the cove or through the shared building footprint", () => {
   expect(walkable(44, 10)).toBe(false);
-  const solid=MAPS[0].landmarks.find(p=>p.kind==='hut')!;
-  expect(walkable(solid.x-5,solid.z-5)).toBe(false);
+  const solid = MAPS[0].landmarks.find(
+    (p) => buildingFootprint(p.kind, p.x, p.z).length,
+  )!;
+  const footprint = buildingFootprint(solid.kind, solid.x, solid.z);
+  expect(
+    walkable(
+      footprint.reduce((n, p) => n + p.x, 0) / 4,
+      footprint.reduce((n, p) => n + p.z, 0) / 4,
+    ),
+  ).toBe(false);
   let p = { ...initialState().player, x: 58, z: 0 };
   for (let i = 0; i < 200; i++) p = moveFoot(p, 1, 0, 0.016);
   expect(walkable(p.x, p.z)).toBe(true);
@@ -97,4 +105,107 @@ it("keeps every painted lane centre clear without weakening building collision",
         }
       }
   expect(walkable(18, -239)).toBe(false);
+});
+
+function vesselRun(
+  start: ReturnType<typeof initialState>["boat"],
+  hz: number,
+  seconds: number,
+  input: { forward: number; turn: number },
+  initialSpeed = 0,
+) {
+  let boat = { ...start },
+    speed = initialSpeed,
+    assisted = false;
+  for (let i = 0; i < Math.ceil(hz * seconds); i++) {
+    const result = moveVessel(boat, speed, input.forward, input.turn, 1 / hz);
+    boat = result.boat;
+    speed = result.speed;
+    assisted ||= result.assisted;
+    expect(boatClear(boat)).toBe(true);
+  }
+  return { boat, speed, assisted };
+}
+
+it("recovers a mistaken initial rudder and sails clear of both piers at 30/60Hz", () => {
+  for (const m of MAPS)
+    for (const hz of [30, 60])
+      for (const turn of [-1, 1]) {
+        const dock = dockFor(m.id),
+          start = { ...initialState().boat, ...dock, docked: m.id };
+        const tilted = vesselRun(start, hz, 1, { forward: 0, turn });
+        const departing = vesselRun(tilted.boat, hz, 6, {
+          forward: 1,
+          turn: 0,
+        });
+        expect(departing.assisted).toBe(true);
+        expect(departing.boat.z).toBeLessThan(dock.z - 18);
+        expect(departing.speed).toBeGreaterThan(4);
+      }
+});
+
+it("held throttle plus either rudder exits the narrow berth before restoring steering", () => {
+  for (const m of MAPS)
+    for (const hz of [20, 60, 120])
+      for (const turn of [-1, 1]) {
+        const dock = dockFor(m.id);
+        let boat: BoatCheckpoint = {
+          ...initialState().boat,
+          ...dock,
+          docked: m.id,
+        };
+        let speed = 0,
+          escaped = false;
+        for (let i = 0; i < hz * 10; i++) {
+          const r = moveVessel(boat, speed, 1, turn, 1 / hz);
+          boat = r.boat;
+          speed = r.speed;
+          expect(boatClear(boat)).toBe(true);
+          if (
+            boat.z < dock.z - 12 &&
+            Math.abs(boat.heading) > 0.1 &&
+            speed > 1
+          ) {
+            escaped = true;
+            break;
+          }
+        }
+        expect(escaped, `${m.id} ${hz}Hz rudder${turn}`).toBe(true);
+        const steering = vesselRun(boat, hz, 0.5, { forward: 1, turn }, speed);
+        expect(Math.abs(steering.boat.heading)).toBeGreaterThan(0.05);
+      }
+});
+
+it("S brakes and reverses away from either dock without changing the saved geometry", () => {
+  for (const m of MAPS) {
+    const dock = dockFor(m.id),
+      start = { ...initialState().boat, ...dock, docked: m.id };
+    const reverse = vesselRun(start, 60, 3, { forward: -1, turn: 1 });
+    expect(reverse.boat.z).toBeGreaterThan(dock.z + 3);
+    expect(reverse.speed).toBeCloseTo(-2);
+    expect(reverse.boat.docked).toBe(null);
+    const braking = vesselRun(
+      { ...start, x: 100, z: dock.z - 50, docked: null },
+      60,
+      1.5,
+      { forward: -1, turn: 0 },
+      7.6,
+    );
+    expect(Math.abs(braking.speed)).toBeLessThan(0.5);
+  }
+});
+
+it("a hull stopped against shore can back away instead of remaining trapped", () => {
+  const start = {
+    ...initialState().boat,
+    x: 0,
+    z: 115,
+    heading: 0,
+    docked: null,
+  };
+  const contact = vesselRun(start, 60, 9, { forward: 1, turn: 0 }, 7);
+  expect(contact.speed).toBeLessThan(0.1);
+  const reverse = vesselRun(contact.boat, 60, 4, { forward: -1, turn: 0 });
+  expect(reverse.boat.z).toBeGreaterThan(contact.boat.z + 4);
+  expect(reverse.speed).toBeCloseTo(-2);
 });

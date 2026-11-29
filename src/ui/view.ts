@@ -1,3 +1,4 @@
+import { ERRANDS, SCENIC_SITES } from "../data/content";
 import { resourceUrl } from "../data/resource-url";
 import { DialogueView, type PortraitFrame } from "./dialogue-view";
 import { DEFAULT_SETTINGS } from "../data/navigation";
@@ -5,7 +6,7 @@ import type { GameState } from "../state/game";
 import type { Session } from "../game/session";
 import type { Dialogue } from "../game/dialogue";
 import type { FishingState } from "../activities/fishing";
-import { homeFund } from "../state/game";
+import { homeFund, cozyProgress } from "../state/game";
 import { MAPS } from "../world/world";
 import { project } from "../world/projection";
 export const escapeHTML = (s: unknown) =>
@@ -294,11 +295,12 @@ export class View {
     this.show(
       "settings",
       "Make yourself comfortable",
-      `<label class="setting"><span>Sound off</span><input type="checkbox" data-setting="muted" ${s.settings.muted ? "checked" : ""}></label><label class="setting"><span>Master volume</span><input type="range" min="0" max="1" step="0.05" value="${s.settings.volume}" data-setting="volume" aria-label="Master volume"></label>${(["music", "ambience", "sfx"] as const).map((id) => `<label class="setting"><span>${id === "sfx" ? "Sound effects" : id === "music" ? "Music" : "Ambience"}</span><input type="range" min="0" max="1" step="0.05" value="${s.settings[id]}" data-setting="${id}" aria-label="${id === "sfx" ? "Sound effects" : id === "music" ? "Music" : "Ambience"} volume"></label>`).join("")}<label class="setting"><span>Instant dialogue text</span><input type="checkbox" data-setting="text" ${s.settings.instantText ? "checked" : ""}></label><label class="setting"><span>Reduced decorative motion</span><input type="checkbox" data-setting="motion" ${s.settings.reducedMotion ? "checked" : ""}></label><p id="audio-status" class="minor" role="status">Original coastal music and sea ambience.</p><dl><dt>Walking</dt><dd>WASD or arrows · follow the screen directions</dd><dt>Sailing</dt><dd>W / Up to sail, S / Down to slow, A / D to steer</dd><dt>At the pier</dt><dd>E to board or tie up and step ashore</dd><dt>Fishing</dt><dd>F to cast or cancel; Space when a fish bites</dd><dt>Finding your way</dt><dd>M chart · J journal · Esc pause · R return to a safe pier</dd><dt>Closer look</dt><dd>Scroll to switch between crisp pixel zoom levels</dd></dl>`,
+      `<label class="setting"><span>Sound off</span><input type="checkbox" data-setting="muted" ${s.settings.muted ? "checked" : ""}></label><label class="setting"><span>Master volume</span><input type="range" min="0" max="1" step="0.05" value="${s.settings.volume}" data-setting="volume" aria-label="Master volume"></label>${(["music", "ambience", "sfx"] as const).map((id) => `<label class="setting"><span>${id === "sfx" ? "Sound effects" : id === "music" ? "Music" : "Ambience"}</span><input type="range" min="0" max="1" step="0.05" value="${s.settings[id]}" data-setting="${id}" aria-label="${id === "sfx" ? "Sound effects" : id === "music" ? "Music" : "Ambience"} volume"></label>`).join("")}<label class="setting"><span>Instant dialogue text</span><input type="checkbox" data-setting="text" ${s.settings.instantText ? "checked" : ""}></label><label class="setting"><span>Reduced decorative motion</span><input type="checkbox" data-setting="motion" ${s.settings.reducedMotion ? "checked" : ""}></label><p id="audio-status" class="minor" role="status">Original coastal music and sea ambience.</p><dl><dt>Walking</dt><dd>WASD or arrows · follow the screen directions</dd><dt>Sailing</dt><dd>W / Up to sail ahead, S / Down to brake or reverse, A / D to steer</dd><dt>At the pier</dt><dd>E to board or tie up and step ashore</dd><dt>Fishing</dt><dd>F to cast or cancel; Space when a fish bites</dd><dt>Finding your way</dt><dd>M chart · J journal · Esc pause · R return to a safe pier</dd><dt>Closer look</dt><dd>Scroll to switch between crisp pixel zoom levels</dd></dl>`,
       this.button("Back to the afternoon", "close"),
     );
   }
   journal(s: GameState) {
+    const cozy = cozyProgress(s);
     const list = [
       s.delivery === "complete"
         ? "Parcel delivered · 120 coins earned"
@@ -323,7 +325,7 @@ export class View {
     this.show(
       "journal",
       "Notes from the sea",
-      `<ul class="journal">${list.map((x) => `<li>${x}</li>`).join("")}</ul><p>In your creel: <b>${s.inventory.sardine} silver sardine</b> · <b>${s.inventory.bream} sunlit bream</b>.</p><p>Home fund: <b>${s.wallet} / 500 coins</b>. ${s.wallet >= 150 ? "Your first savings milestone is reached." : "A delivery and a few catches will make a beginning."}</p>`,
+      `<ul class="journal">${list.map((x) => `<li>${x}</li>`).join("")}</ul><p>In your creel: <b>${s.inventory.sardine} silver sardine</b> · <b>${s.inventory.bream} sunlit bream</b>.</p><h2>Small jobs & places</h2><ul class="journal">${(Object.keys(ERRANDS) as (keyof typeof ERRANDS)[]).map((id) => `<li>${escapeHTML(ERRANDS[id].title)} · ${cozy.errands[id] === "available" ? "Ask " + (id === "beacon" ? "Ellis" : id === "tideNotes" ? "Nessa" : "Tomas") : cozy.errands[id] === "complete" ? "Complete" : id === "beacon" ? "Carry supplies up to the meadow beacon" : id === "tideNotes" ? `Tide marks ${cozy.tideSurvey.length}/2 · pools and shell arch, then Nessa` : "Bring Tomas one sardine and one bream"}</li>`).join("")}</ul><p>Places noticed: ${cozy.sights.length ? cozy.sights.map((id) => escapeHTML(SCENIC_SITES[id].name)).join(" · ") : "Take a little time to look around."}</p><p>${cozy.miraReflection ? "Shared two quiet views with Mira; her next drawing is hers to choose." : s.story.outingComplete ? "Mira’s next page · notice the quiet shore and Saltglass cove, then talk with her." : "Mira has her own work and an afternoon to share, when you both choose."}</p><p>Home fund: <b>${s.wallet} / 500 coins</b>. ${s.wallet >= 150 ? "Your first savings milestone is reached." : "A delivery and a few catches will make a beginning."}</p>`,
       this.button("Close journal", "close"),
     );
   }

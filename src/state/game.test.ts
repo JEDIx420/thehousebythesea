@@ -1,4 +1,4 @@
-import {navigation} from "../data/navigation";
+import { navigation } from "../data/navigation";
 import { describe, expect, it } from "vitest";
 import { homeFund, initialState, reduce, type GameState } from "./game";
 import {
@@ -19,7 +19,12 @@ function atSaltglass(state: GameState): GameState {
       mode: "walk",
       island: "saltglass-bay",
     },
-    boat: { x: 63, z: navigation("saltglass-bay").dock.z, heading: 0, docked: "saltglass-bay" },
+    boat: {
+      x: 63,
+      z: navigation("saltglass-bay").dock.z,
+      heading: 0,
+      docked: "saltglass-bay",
+    },
   });
 }
 
@@ -159,7 +164,10 @@ describe("versioned snapshots", () => {
       muted: true,
       volume: 0.6,
       reducedMotion: false,
-      music: 0.7, ambience:0.35,sfx:0.55,instantText:false,
+      music: 0.7,
+      ambience: 0.35,
+      sfx: 0.55,
+      instantText: false,
     });
     expect(JSON.stringify(raw)).toBe(before);
     expect(migrateLegacy(raw)).toEqual(copy);
@@ -219,5 +227,32 @@ describe("versioned snapshots", () => {
     await expect(saveGame(initialState())).rejects.toThrow(
       "Saving is unavailable",
     );
+  });
+});
+
+describe("additive coastal days persistence", () => {
+  it("restores an omitted historical cozy extension without resetting original progress", () => {
+    const state = initialState();
+    state.wallet = 195;
+    state.delivery = "complete";
+    state.story.outingComplete = true;
+    delete state.cozy;
+    const restored = parseSave(state);
+    expect(restored.cozy).toEqual(initialState().cozy);
+    expect(restored.wallet).toBe(195);
+    expect(restored.delivery).toBe("complete");
+    expect(restored.story).toEqual(state.story);
+    expect(state.cozy).toBeUndefined();
+  });
+  it("rejects present malformed extension rather than resetting or overwriting it", () => {
+    for (const cozy of [
+      null,
+      [],
+      {},
+      { ...initialState().cozy, version: 99 },
+      { ...initialState().cozy, sights: ["unknown"] },
+    ]) {
+      expect(() => parseSave({ ...initialState(), cozy })).toThrow(SaveError);
+    }
   });
 });

@@ -26,6 +26,52 @@ function edge(x, z, points, closed = true) {
     d = Math.min(d, segment(x, z, points[i], points[(i + 1) % points.length]));
   return d;
 }
+// Authored landscape regions and directional cast shadows. Pixel detail follows
+// meaningful beds/paths/canopies rather than uniform random stipple.
+const lighting = new WeakMap();
+function lightFields(map){
+ if(lighting.has(map))return lighting.get(map);
+ const fields=(map.landmarks??[]).flatMap(p=>{
+  const box=WORLD.buildings[p.kind];
+  if(box){const w=box.width,d=box.depth,dx=8,dz=2;return [{height:heightAtLocal(map,p.x,p.z),polygon:[[p.x-w,p.z-d],[p.x,p.z-d],[p.x+dx,p.z-d+dz],[p.x+dx,p.z+dz],[p.x-w+dx,p.z+dz],[p.x-w,p.z]]}];}
+  if(p.kind==='tree')return [{height:heightAtLocal(map,p.x,p.z),tree:[p.x+4,p.z+2]}];
+  return [];
+ });lighting.set(map,fields);return fields;
+}
+function terrainColor(map,x,z,n,raised=false){
+ const grassy=raised||inside(x,z,map.grass),path=map.paths.some(points=>edge(x,z,points,false)<2.6),zone=(map.landscapes??[]).find(a=>inside(x,z,a.polygon))?.kind;
+ let c=grassy?(map.tone==='cool'?P.grassShade:P.grass):(map.tone==='cool'?P.plaster:P.sand);
+ // Broad sunlit meadow patches, shaded woodland floors and planted garden rows.
+ const patch=.5+.22*Math.sin(x*.11+Math.sin(z*.07)*1.6)+.22*Math.cos(z*.09+x*.025);
+ if(grassy){
+  if(zone==='woodland')c=patch<.28?P.leafDark:patch<.6?P.grassShade:P.grass;
+  else if(zone==='garden')c=Math.floor((x-z)/3)%3===0?P.grassShade:P.grassLight;
+  else if(zone==='meadow'||zone==='wildflower')c=patch<.24?P.grassLight:P.grass;
+  else if(zone==='heath')c=patch<.18?P.sandShade:patch<.45?P.grass:P.grassShade;
+  else if(n<.018)c=n<.009?P.grassLight:P.grassShade;
+ }else if(n<.014)c=P.sandLight;
+ if(zone==='paved'){
+  const a=Math.floor((x+z)*1.2),b=Math.floor((x-z)*.8);
+  c=a%6===0||b%8===0?P.sandShade:P.plaster;
+ }
+ if(path){const a=Math.floor((x+z)*1.2),b=Math.floor((x-z)*.8);c=(a%6===0||b%8===0)&&n<.5?P.sandShade:P.sandLight;}
+ const h=heightAtLocal(map,x,z);
+ const shadow=lightFields(map).some(f=>Math.abs(f.height-h)<1&& (f.tree?(((x-f.tree[0])/7)**2+((z-f.tree[1])/3.7)**2<1):inside(x,z,f.polygon)));
+ if(shadow){if(c===P.grassLight)c=P.grass;else if([P.grass,P.grassShade,P.leafDark].includes(c))c=P.grassShade;else if([P.sandLight,P.sand,P.cream,P.plaster].includes(c))c=P.sandShade;}
+ return c;
+}
+function plantedDetails(c,map,project,clip){
+ for(const zone of map.landscapes??[]){
+  if(!['garden','wildflower','heath','meadow'].includes(zone.kind))continue;
+  const xs=zone.polygon.map(p=>p[0]),zs=zone.polygon.map(p=>p[1]);
+  for(let x=Math.ceil(Math.min(...xs));x<Math.max(...xs);x+=3)for(let z=Math.ceil(Math.min(...zs));z<Math.max(...zs);z+=3){
+   if((clip&&!inside(x,z,clip))||!inside(x,z,zone.polygon)||map.paths.some(p=>edge(x,z,p,false)<3.2))continue;
+   const n=noise(x,z,317);if(n>(zone.kind==='garden'?.5:.15))continue;
+   const [px,py]=project(x,z);const color=zone.kind==='heath'?P.lavender:n<.08?P.cream:P.coralLight;
+   c.line(px,py,px+1,py-3,P.leafDark);c.pixel(px,py-3,color);c.pixel(px+1,py-4,n<.08?P.gold:color);c.pixel(px+2,py-3,color);
+  }
+ }
+}
 export function landSpec(map){const ps=[...map.shore,[map.dock.minX,map.dock.minZ],[map.dock.minX,map.dock.maxZ],[map.dock.maxX,map.dock.minZ],[map.dock.maxX,map.dock.maxZ]].map(([x,z])=>[(x-z)*WORLD.projection.x,(x+z)*WORLD.projection.y]),minX=Math.floor(Math.min(...ps.map(p=>p[0])))-40,minY=Math.floor(Math.min(...ps.map(p=>p[1])))-40,maxX=Math.ceil(Math.max(...ps.map(p=>p[0])))+40,maxY=Math.ceil(Math.max(...ps.map(p=>p[1])))+40;return {width:Math.ceil((maxX-minX)/32)*32,height:Math.ceil((maxY-minY)/32)*32,anchor:[-minX,-minY]};}
 export function land(map = WORLD.havenport) {
   const spec=landSpec(map),c=new PixelCanvas(spec.width,spec.height),anchor=spec.anchor,sx=WORLD.projection.x,sy=WORLD.projection.y;
@@ -60,43 +106,16 @@ export function land(map = WORLD.havenport) {
         color = d < 2 ? P.teal : P.seaLight;
         if (n < 0.006) color = P.foam;
       } else {
-        const grassy = inside(x, z, map.grass),
-          path = map.paths.some((points) => edge(x, z, points, false) < 2.6);
-        color = grassy
-          ? map.tone === "cool"
-            ? P.grassShade
-            : P.grass
-          : map.tone === "cool"
-            ? P.plaster
-            : P.sand;
-        if (grassy && n < 0.024)
-          color = n < 0.012 ? P.grassLight : P.grassShade;
-        if (!grassy && n < 0.009) color = P.sandLight;
-        if (path) {
-          color = P.sandLight;
-          const a = Math.floor((x + z) * 1.2),
-            b = Math.floor((x - z) * 0.8);
-          if ((a % 6 === 0 || b % 8 === 0) && n < 0.5) color = P.sandShade;
-          else if (n < 0.008) color = P.cream;
-        }
+        color = terrainColor(map,x,z,n);
         if (d < 0.45 && noise(px >> 2, py >> 1, 77) > 0.25) color = P.foam;
         // Broken sandy edge and grass tufts prevent a perfect geometric cutout.
-        if (grassy && !path && n < 0.004) {
+        if (inside(x,z,map.grass) && !map.paths.some(p=>edge(x,z,p,false)<3) && n < 0.002) {
           c.line(px, py, px + 1, py - 2, P.grassLight);
         }
       }
       c.pixel(px, py, color);
     }
-  // Raised surfaces and visible shaded retaining-wall faces share the exact zone data.
-  for (const level of map.levels ?? []) {
-    const project = (p, h = 0) => [
-      anchor[0] + (p[0] - p[1]) * sx,
-      anchor[1] + (p[0] + p[1]) * sy - h,
-    ];
-    const points = level.polygon;
-    // Vertical faces are separate foot-depth overlays, never flattened into ground.
-    // Raised top is a separate occluding depth layer too.
-  }
+  plantedDetails(c,map,(x,z)=>[anchor[0]+(x-z)*sx,anchor[1]+(x+z)*sy]);
   for (const r of map.ramps ?? []) {
     const [a, b, d, e] = r.rect;
     for (let x = a; x <= d; x += 0.2)
@@ -181,9 +200,9 @@ export function cliffFrames(map) {
       );
     for(let y=1;y<c.height-1;y++)for(let x=1;x<c.width-1;x++)if(c.data[(y*c.width+x)*4+3]){
       const u=(x+minX)/WORLD.projection.x,v=(y+minY+level.height)/WORLD.projection.y,wx=mid[0]+(u+v)/2,wz=mid[1]+(v-u)/2,n=noise(x,y,1128);
-      if(map.paths.some(points=>edge(wx,wz,points,false)<2.6))c.pixel(x,y,n<.03?P.sandShade:P.sandLight);
-      else if(n<.026)c.pixel(x,y,n<.012?P.grassLight:P.grass);
+      c.pixel(x,y,terrainColor(map,wx,wz,n,true));
     }
+    plantedDetails(c,map,(x,z)=>[(x-mid[0]-z+mid[1])*WORLD.projection.x-minX,(x-mid[0]+z-mid[1])*WORLD.projection.y-level.height-minY],poly);
     // Use image centre as placement anchor and store explicit projected offset for this top.
     frames.push({
       id: `top-${map.id}-${level.id}`,
@@ -240,12 +259,15 @@ export function cliffFrames(map) {
           dx === 0 ? P.wallShade : P.sandShade,
           P.woodDark,
         );
-        for (let h = 4; h < level.height; h += 5)
-          c.line(
-            ...project(p, h).map((v, j) => v + anchor[j]),
-            ...project(q, h).map((v, j) => v + anchor[j]),
-            P.plaster,
-          );
+        // Coastal rock uses broken strata and fissures, not the garden's
+        // regular retaining masonry. Every face still matches the same height.
+        const natural=level.material==='coastal-strata';
+        for(let h=4;h<level.height;h+=natural?7:6){
+          const pa=project(p,h),qa=project(q,h+(natural?Math.round(noise(i,h,64)*3)-1:0));
+          c.line(pa[0]+anchor[0],pa[1]+anchor[1],qa[0]+anchor[0],qa[1]+anchor[1],natural?(h%2?P.wallShade:P.plaster):P.plaster);
+          if(!natural){const a=project([(p[0]+q[0])/2,(p[1]+q[1])/2],h);c.line(a[0]+anchor[0],a[1]+anchor[1],a[0]+anchor[0],a[1]+anchor[1]+5,P.woodLight);}
+        }
+        if(natural&&i%3===0){const a=project(p,level.height-3),b=project(q,3);c.line(a[0]+anchor[0],a[1]+anchor[1],b[0]+anchor[0],b[1]+anchor[1],P.woodLight);}
         c.line(
           ...project(p, level.height).map((v, j) => v + anchor[j]),
           ...project(q, level.height).map((v, j) => v + anchor[j]),

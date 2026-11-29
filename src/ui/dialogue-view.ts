@@ -136,7 +136,7 @@ export class DialogueView {
     const counterpart: Beat = {
       speakerId:
         beat.speakerId === "rowan"
-          ? d.beats.find((b) => b.speakerId !== "rowan")!.speakerId
+          ? (d.beats.find((b) => b.speakerId !== "rowan")?.speakerId ?? "rowan")
           : "rowan",
       expressionId: "thoughtful",
       text: "",

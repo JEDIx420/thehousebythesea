@@ -1,5 +1,5 @@
-import type { GameState } from "../state/game";
-import { FISH } from "../data/content";
+import { cozyProgress, type GameState } from "../state/game";
+import { FISH, SCENIC_SITES, type ScenicId } from "../data/content";
 export interface Choice {
   label: string;
   action: string;
@@ -19,6 +19,177 @@ export interface Dialogue {
 }
 const close: Choice = { label: "See you soon", action: "close" };
 function conversationData(id: string, s: GameState): Omit<Dialogue, "beats"> {
+  const cozy = cozyProgress(s);
+  if (id.startsWith("scenic-") && Object.hasOwn(SCENIC_SITES, id.slice(7))) {
+    const site = id.slice(7) as ScenicId,
+      place = SCENIC_SITES[site];
+    return {
+      speaker: "Rowan",
+      role: "NOTES FROM THE COAST",
+      title: place.name,
+      paragraphs: [
+        place.description,
+        site === "beacon" && cozy.errands.beacon === "active"
+          ? "The dry lantern store has room for Ellis’s wick and wax. A small job, but someone will see the light from home tonight."
+          : site === "tide-pools" || site === "shell-arch"
+            ? cozy.errands.tideNotes === "active"
+              ? "You mark the waterline in Nessa’s notebook. Both the tide pools and the shell arch will help her compare the marks."
+              : "You take a moment to remember the waterline. Nessa might have a use for a careful observer."
+            : "There is no hurry to leave. You can keep the view without owning any of it.",
+      ],
+      choices: [
+        ...(site === "beacon" && cozy.errands.beacon === "active"
+          ? [
+              {
+                label: "Leave the lantern supplies · 45 coins",
+                action: "finish-beacon",
+              },
+            ]
+          : []),
+        { label: "Keep exploring", action: "close" },
+      ],
+    };
+  }
+  if (id === "cozy-ellis")
+    return {
+      speaker: "Ellis",
+      role: "A LITTLE WORK CLOSE TO HOME",
+      title: "A light for the evening",
+      paragraphs:
+        cozy.errands.beacon === "complete"
+          ? [
+              "“The keeper found the wick and wax. A steady light is easy to take for granted until you’re the one looking for it.”",
+              "“Keep exploring. There are good afternoons above the roofs as well as beyond the harbour.”",
+            ]
+          : [
+              "“The meadow beacon needs a fresh parcel of wick and wax. Follow the LIGHT signs up the ramp west of the post office, then the path through the meadow.”",
+              "“Leave it in the dry lantern store by the beacon. Forty-five coins from the maintenance fund. You can fit it around your other work.”",
+            ],
+      choices: [
+        ...(cozy.errands.beacon === "available"
+          ? [
+              {
+                label: "Carry the lantern supplies · 45 coins",
+                action: "accept-beacon",
+              },
+            ]
+          : []),
+        close,
+      ],
+    };
+  if (id === "cozy-nessa") {
+    const done = cozy.errands.tideNotes === "complete",
+      surveyed =
+        cozy.tideSurvey.includes("tide-pools") &&
+        cozy.tideSurvey.includes("shell-arch");
+    return {
+      speaker: "Nessa",
+      role: "KNOWING THE WATER",
+      title: "Nessa’s tide notebook",
+      paragraphs: done
+        ? [
+            "“Those two marks tell a clearer story together. I’ll compare them with my own notes before setting the nets.”",
+            "“Thank you for looking carefully instead of taking something home. The shore needs that kind of visitor.”",
+          ]
+        : [
+            "“I keep a notebook of the tide. Would you compare the waterline at the pools south of the quay and under the shell arch on the high cliff?”",
+            "“Take the quay path south for the pools; the pale road and ramp west of town lead up to the arch. Come back to me with both marks. Sixty coins for the survey, not for gathering shells.”",
+            cozy.errands.tideNotes === "active"
+              ? `“Your notebook has ${cozy.tideSurvey.length} of the two marks. A careful look at each place is enough.”`
+              : "“There’s no rush. The notes can wait until you’re ready for a walk.”",
+          ],
+      choices: [
+        ...(cozy.errands.tideNotes === "available"
+          ? [
+              {
+                label: "Take the tide notebook · 60 coins",
+                action: "accept-tide-notes",
+              },
+            ]
+          : cozy.errands.tideNotes === "active" && surveyed
+            ? [
+                {
+                  label: "Share both tide marks · 60 coins",
+                  action: "finish-tide-notes",
+                },
+              ]
+            : []),
+        close,
+      ],
+    };
+  }
+  if (id === "cozy-seller") {
+    const status = cozy.errands.marketOrder,
+      ready = s.inventory.sardine > 0 && s.inventory.bream > 0;
+    return {
+      speaker: "Tomas",
+      role: "THE SUPPER TABLE",
+      title: "Something for the neighbours",
+      paragraphs:
+        status === "complete"
+          ? [
+              "“Both fish are wrapped and on their way. That’s supper sorted for two neighbours who’ve had a long day.”",
+              "“I still buy ordinary catches whenever you like. No need to turn every fishing trip into a commission.”",
+            ]
+          : [
+              "“A neighbour asked for one silver sardine and one sunlit bream. Bring me both together and the order pays sixty coins.”",
+              "“I’ll take just one of each from your creel; anything else stays yours. Or sell your fish normally. This little order is optional.”",
+            ],
+      choices: [
+        ...(status === "available"
+          ? [
+              {
+                label: "Take the supper order · 60 coins",
+                action: "accept-market-order",
+              },
+            ]
+          : status === "active" && ready
+            ? [
+                {
+                  label: "Supply one sardine and one bream · 60 coins",
+                  action: "finish-market-order",
+                },
+              ]
+            : []),
+        close,
+      ],
+    };
+  }
+  if (id === "cozy-mira") {
+    const ready =
+      cozy.sights.includes("quiet-shore") && cozy.sights.includes("quiet-cove");
+    return {
+      speaker: "Mira",
+      role: "HER OWN KIND OF MAP",
+      title: cozy.miraReflection
+        ? "The places between the work"
+        : "A page with room to breathe",
+      paragraphs: cozy.miraReflection
+        ? [
+            "“I drew the quiet places on the back of the harbour sheet. The printer can decide whether they belong. I think they do.”",
+            "“Your boat and my work won’t always need the same route. I like knowing we can tell each other what we found.”",
+            "“Next time I take an afternoon off, I’ll bring the tea. No grand promises. Just another day we might choose.”",
+          ]
+        : !s.story.outingComplete
+          ? [
+              "“The harbour guide is taking shape. I want to leave some room for places people pass without noticing.”",
+              "“Let’s make our first crossing when we’re ready. I’ll know better what the next page needs after that.”",
+            ]
+          : [
+              "“The printer asked for busy harbours. I want one quieter page too: the beach north of the post office, and Saltglass’s sheltered cove west of the quay.”",
+              "“Walk there in your own time. Tell me what you noticed; I’ll decide what belongs in the drawing. This isn’t a commission, and you don’t owe me a day.”",
+              ready
+                ? "“You’ve seen both? I’d like to hear which small things stayed with you.”"
+                : "“You don’t need to collect anything. Leave the shore as you found it.”",
+            ],
+      choices: [
+        ...(s.story.outingComplete && ready && !cozy.miraReflection
+          ? [{ label: "Share the two quiet views", action: "share-sketches" }]
+          : []),
+        close,
+      ],
+    };
+  }
   if (id === "ellis")
     return {
       speaker: "Ellis",
@@ -159,7 +330,27 @@ function conversationData(id: string, s: GameState): Omit<Dialogue, "beats"> {
 
 export function conversation(id: string, s: GameState): Dialogue {
   const d = conversationData(id, s),
-    speakerId = id === "seller" ? "tomas" : id;
+    speakerId = id.startsWith("scenic-")
+      ? "rowan"
+      : ((
+          {
+            "cozy-ellis": "ellis",
+            "cozy-nessa": "nessa",
+            "cozy-seller": "tomas",
+            "cozy-mira": "mira",
+            seller: "tomas",
+          } as Record<string, string>
+        )[id] ?? id);
+  const extra = (
+    {
+      ellis: { label: "Any work around Havenport?", action: "work-ellis" },
+      nessa: { label: "Ask about the tide notebook", action: "work-nessa" },
+      seller: { label: "Ask about the supper order", action: "work-seller" },
+      mira: { label: "Ask about her next page", action: "work-mira" },
+    } as Record<string, Choice>
+  )[id];
+  if (extra && (id !== "mira" || s.story.metMira))
+    d.choices = [...d.choices, extra];
   const expressions: Beat["expressionId"][] =
     id === "mira"
       ? s.story.outingVisitedSaltglass

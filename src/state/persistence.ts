@@ -1,6 +1,6 @@
 import { migrateWorld } from "./migrate-world";
 import { DEFAULT_SETTINGS, WORLD_VERSION } from "../data/navigation";
-import { initialState, reduce, type GameState } from "./game";
+import { initialState, reduce, validateCozy, type GameState } from "./game";
 export const STORAGE = {
   database: "thehousebythesea-pixel",
   store: "snapshots",
@@ -92,7 +92,13 @@ function validate(
     throw new SaveError(
       "This save contains invalid progress. The original has been kept.",
     );
+  const cozy = validateCozy(v.cozy);
+  if (!cozy)
+    throw new SaveError(
+      "This voyage contains invalid notebook progress. The original has been kept.",
+    );
   const snapshot = JSON.parse(JSON.stringify(v)) as GameState;
+  snapshot.cozy = cozy;
   snapshot.schemaVersion = 2;
   snapshot.worldVersion = historical ? "pixel-first-voyage-v1" : WORLD_VERSION;
   snapshot.settings = { ...DEFAULT_SETTINGS, ...snapshot.settings };

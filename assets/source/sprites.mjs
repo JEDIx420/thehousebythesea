@@ -72,279 +72,209 @@ export function tile(kind, variant = 0) {
     if (!mask[i + 3]) c.data.fill(0, i, i + 4);
   return c;
 }
+// Compact storybook adults: 35px tall, generous faces and rounded silhouettes.
+// Frame/foot anchors remain unchanged so every old world checkpoint stays valid.
 export function character(name, dir, frame, walking) {
   const c = new PixelCanvas(48, 72),
-    isMira = name === "mira",
-    isEllis = name === "ellis",
-    isNessa = name === "nessa",
-    isTomas = name === "tomas";
+    x = 24,
+    y = 64;
+  const mira = name === "mira",
+    ellis = name === "ellis",
+    nessa = name === "nessa",
+    tomas = name === "tomas";
   const back = dir === "n",
     side = dir === "e" || dir === "w",
-    mirror = dir === "w" ? -1 : 1;
-  // Twelve authored contact/passing poses: planted stance, compression, swing.
-  const gait = [
-    [-1, 0, 0, 1],
-    [0, 1, -1, 0],
-    [1, 2, -1, -1],
-    [2, 1, 0, 0],
-    [2, 0, 1, 1],
-    [1, 0, 2, 0],
-    [0, -1, 2, -1],
-    [-1, -2, 1, 0],
-    [-2, -1, 0, 1],
-    [-2, 0, -1, 0],
-    [-2, 0, -2, -1],
-    [-1, 0, -1, 0],
-  ][frame % 12];
-  const step = walking ? gait[0] / 2 : 0,
-    bob = walking ? gait[3] : frame === 1 ? -1 : frame === 2 ? 1 : 0;
-  const x = 24,
-    y = 64,
-    skin = isNessa ? P.skinShade : P.skin,
-    hair = isMira ? P.auburn : isEllis ? P.wallShade : P.hairDark;
-  const shirt = isMira
-      ? P.cream
-      : isEllis
+    m = dir === "w" ? -1 : 1;
+  const skin = nessa ? P.skinShade : P.skin;
+  const hair = mira ? P.auburn : ellis ? P.wallShade : P.hairDark;
+  const shirt = ellis ? P.blue : tomas ? P.coralLight : P.cream;
+  const coat = mira
+    ? P.coral
+    : ellis
+      ? P.blueDark
+      : nessa
         ? P.blue
-        : isTomas
-          ? P.coral
-          : P.cream,
-    vest = isMira
-      ? P.coral
-      : isEllis
-        ? P.blueDark
-        : isNessa
-          ? P.blue
-          : isTomas
-            ? P.woodDark
-            : P.teal;
-  c.ellipse(26, 65, 10, 3, rgba(P.deep, 72));
-  // Shoes and independently planted legs, knees alternate with arms.
-  const stride = Math.round(step * 3),
-    leftLift = walking ? Math.max(0, gait[1]) : 0,
-    rightLift = walking ? Math.max(0, gait[2]) : 0,
-    strideX = side ? Math.round(step * 5) * mirror : 0;
-  poly(
-    c,
+        : tomas
+          ? P.wood
+          : P.teal;
+  // Contact / compression / passing / swing. Each foot has its own lift.
+  const poses = [
+    [-2, 0, 2, -1],
+    [-2, 0, 1, 0],
+    [-1, 0, 0, 1],
+    [0, 0, 0, 1],
+    [1, 1, 0, 0],
+    [2, 2, 0, -1],
+    [2, 2, 0, 0],
+    [2, 1, 0, 1],
+    [1, 0, 0, 1],
+    [0, 0, 0, 0],
+    [-1, 0, 1, -1],
+    [-2, 0, 2, 0],
+  ];
+  const [s, l, r, b] = walking
+    ? poses[frame % 12]
+    : [0, 0, 0, frame === 1 ? -1 : 0];
+  const stride = side ? s * m : Math.round(s / 2),
+    bob = b;
+  c.ellipse(x + 3, y + 1, 8, 2, rgba(P.deep, 72));
+  // Short planted boots and trousers, a soft pear-shaped coat.
+  c.rect(x - 5 + stride, y - 9 - l, 4, 8, P.blueDark);
+  c.rect(x + 1 - stride, y - 9 - r, 4, 8, P.ink);
+  c.rect(x - 6 + stride, y - 2 - l, 5, 2, P.woodDark);
+  c.rect(x + 1 - stride, y - 2 - r, 5, 2, P.woodDark);
+  c.line(x - 4 + stride, y - 8 - l, x - 4 + stride, y - 4 - l, P.blue);
+  const arm = walking ? -s : frame === 3 ? -3 : 0;
+  c.line(x - 6, y - 19 + bob, x - 8, y - 12 + bob + arm, shirt, 3);
+  c.rect(x - 8, y - 11 + bob + arm, 3, 3, skin);
+  c.line(x + 5, y - 19 + bob, x + 7, y - 12 + bob - arm, shirt, 3);
+  c.rect(x + 7, y - 11 + bob - arm, 3, 3, skin);
+  c.poly(
     [
-      [x - 7, y - 25],
-      [x, y - 25],
-      [x - 2 + strideX, y - 2 - leftLift],
-      [x - 8 + strideX, y - 2 - leftLift],
+      [x - 5, y - 21 + bob],
+      [x + 5, y - 21 + bob],
+      [x + 7, y - 9 + bob],
+      [x - 6, y - 9 + bob],
     ],
-    "blueDark",
+    coat,
+    P.woodDark,
   );
-  poly(
-    c,
-    [
-      [x, y - 25],
-      [x + 7, y - 25],
-      [x + 8 - strideX, y - 2 - rightLift],
-      [x + 2 - strideX, y - 2 - rightLift],
-    ],
-    "ink",
-  );
-  c.line(x - 5, y - 21, x - 5 + strideX, y - 5 - leftLift, P.blue);
-  c.rect(x - 9 + strideX, y - 3 - leftLift, 8, 3, P.woodDark);
-  c.rect(x + 1 - strideX, y - 3 - rightLift, 8, 3, P.woodDark);
-  if (isMira) {
-    poly(
-      c,
-      [
-        [x - 7, y - 31 + bob],
-        [x + 7, y - 31 + bob],
-        [x + 11 + stride, y - 13],
-        [x - 10 - stride, y - 13],
-      ],
-      "coralDark",
-      "ink",
-    );
-    poly(
-      c,
-      [
-        [x - 5, y - 30 + bob],
-        [x + 6, y - 30 + bob],
-        [x + 7 + stride, y - 15],
-        [x - 6 - stride, y - 15],
-      ],
-      "coral",
-    );
-    c.line(x - 2, y - 29 + bob, x - 2 + stride, y - 15, P.coralLight);
-  }
-  // Sleeves behind the tailored torso, cuffs/hands articulate in the walk.
-  const swing = walking ? Math.round(-step * 3) : frame === 3 ? -3 : 0;
-  poly(
-    c,
-    [
-      [x - 7, y - 42 + bob],
-      [x - 11, y - 39 + bob],
-      [x - 11 + Math.round(swing / 2), y - 31 + bob + swing],
-      [x - 7 + Math.round(swing / 2), y - 30 + bob + swing],
-    ],
-    shirt,
-    "woodDark",
-  );
-  c.rect(x - 10 + Math.round(swing / 2), y - 31 + bob + swing, 4, 7, skin);
-  poly(
-    c,
-    [
-      [x + 6, y - 42 + bob],
-      [x + 10, y - 39 + bob],
-      [x + 11 - Math.round(swing / 2), y - 31 + bob - swing],
-      [x + 7 - Math.round(swing / 2), y - 30 + bob - swing],
-    ],
-    shirt,
-    "woodDark",
-  );
-  c.rect(x + 8 - Math.round(swing / 2), y - 31 + bob - swing, 4, 7, skin);
-  poly(
-    c,
-    [
-      [x - 7, y - 43 + bob],
-      [x + 6, y - 43 + bob],
-      [x + 5, y - 30 + bob],
-      [x + 6, y - 23 + bob],
-      [x - 6, y - 23 + bob],
-      [x - 5, y - 30 + bob],
-    ],
-    vest,
-    "ink",
-  );
-  if (!isMira) c.rect(x - 6, y - 25 + bob, 13, 2, P.woodDark);
   c.line(
-    x - 5,
-    y - 42 + bob,
-    x - 5,
-    y - 26 + bob,
-    isMira ? P.coralLight : P.blueLight,
+    x - 4,
+    y - 19 + bob,
+    x - 4,
+    y - 11 + bob,
+    mira ? P.coralLight : P.blueLight,
   );
+  if (mira || nessa) {
+    c.poly(
+      [
+        [x - 5, y - 13 + bob],
+        [x + 5, y - 13 + bob],
+        [x + 7, y - 5],
+        [x - 7, y - 5],
+      ],
+      mira ? P.coral : P.blueDark,
+    );
+    c.line(
+      x - 4,
+      y - 12 + bob,
+      x - 5,
+      y - 6,
+      mira ? P.coralLight : P.blueLight,
+    );
+  }
   if (!back) {
-    poly(
-      c,
+    c.poly(
       [
-        [x - 4, y - 43 + bob],
-        [x, y - 38 + bob],
-        [x + 3, y - 43 + bob],
+        [x - 3, y - 21 + bob],
+        [x, y - 18 + bob],
+        [x + 3, y - 21 + bob],
       ],
-      "cream",
+      P.cream,
     );
-    c.line(x, y - 36 + bob, x, y - 25 + bob, P.woodDark);
-    c.pixel(x + 1, y - 32 + bob, P.gold);
-  } else c.line(x - 3, y - 40 + bob, x + 5, y - 30 + bob, P.woodDark, 2);
-  // Head: adult proportions, neck and directional face; never mirror lettering/satchel.
-  c.rect(x - 2, y - 47 + bob, 5, 6, skin);
-  poly(
-    c,
-    [
-      [x - 6, y - 56 + bob],
-      [x - 4, y - 60 + bob],
-      [x + 4, y - 60 + bob],
-      [x + 7, y - 56 + bob],
-      [x + 7, y - 49 + bob],
-      [x + 3, y - 44 + bob],
-      [x - 3, y - 45 + bob],
-      [x - 6, y - 49 + bob],
-    ],
-    skin,
-    "hairDark",
+    c.line(x, y - 17 + bob, x, y - 11 + bob, P.woodDark);
+    c.pixel(x + 1, y - 14 + bob, P.gold);
+  } else c.line(x - 4, y - 18 + bob, x + 5, y - 11 + bob, P.woodDark);
+  // Large warm face, small nose, rosy cheeks; identities stay consistent.
+  c.rect(x - 2, y - 23 + bob, 4, 3, skin);
+  c.ellipse(x, y - 28 + bob, 7, 7, P.hairDark);
+  c.ellipse(x, y - 27 + bob, 6, 6, skin);
+  c.rect(x - 6, y - 33 + bob, 12, 4, hair);
+  c.rect(x - 4, y - 35 + bob, 8, 3, hair);
+  c.line(
+    x - 4,
+    y - 33 + bob,
+    x,
+    y - 34 + bob,
+    mira ? P.auburnLight : ellis ? P.cream : P.wood,
   );
-  c.rect(x - 6, y - 57 + bob, 13, 5, hair);
-  c.rect(x - 4, y - 60 + bob, 9, 3, hair);
-  if (back) c.rect(x - 5, y - 54 + bob, 12, isMira ? 12 : 7, hair);
-  else if (side) {
-    const face = x + mirror * 6;
-    c.rect(x - mirror * 4 - 2, y - 54 + bob, 5, 8, hair);
-    if (!walking && frame === 2)
-      c.line(face - mirror * 2, y - 52 + bob, face, y - 52 + bob, P.skinShade);
-    else c.pixel(face - mirror, y - 52 + bob, P.ink);
-    c.pixel(face + mirror, y - 50 + bob, P.skinLight);
-    c.pixel(face, y - 47 + bob, P.skinShade);
-  } else {
-    c.rect(x - 6, y - 54 + bob, 2, isMira ? 11 : 6, hair);
-    c.rect(x + 6, y - 54 + bob, isMira ? 3 : 1, isMira ? 11 : 5, hair);
-    if (!walking && frame === 2) {
-      c.line(x - 3, y - 52 + bob, x - 1, y - 52 + bob, P.skinShade);
-      c.line(x + 3, y - 52 + bob, x + 5, y - 52 + bob, P.skinShade);
-    } else {
-      c.pixel(x - 2, y - 52 + bob, P.ink);
-      c.pixel(x + 4, y - 52 + bob, P.ink);
-    }
-    c.pixel(x + 1, y - 50 + bob, P.skinLight);
-    c.line(x, y - 47 + bob, x + 2, y - 47 + bob, P.skinShade);
-  }
-  if (isMira) {
-    c.line(x - 4, y - 57 + bob, x + 3, y - 58 + bob, P.auburnLight);
-    c.line(x - 7, y - 38 + bob, x + 7, y - 23 + bob, P.woodDark, 2);
-    c.rect(x + 6, y - 25 + bob, 8, 9, P.blueDark);
-    c.rect(x + 7, y - 25 + bob, 6, 3, P.blue);
-    c.pixel(x + 10, y - 21 + bob, P.gold);
-  }
-  if (isNessa) {
-    c.rect(x - 5, y - 54 + bob, 12, 2, P.gold);
-    c.ellipse(x - 5, y - 57 + bob, 3, 3, P.hairDark);
-    poly(
-      c,
-      [
-        [x - 6, y - 31 + bob],
-        [x + 6, y - 31 + bob],
-        [x + 8, y - 13],
-        [x - 8, y - 13],
-      ],
-      "blueDark",
+  if (back) {
+    c.ellipse(x, y - 28 + bob, 6, 6, hair);
+    c.line(x - 4, y - 33 + bob, x, y - 34 + bob, mira ? P.auburnLight : P.wood);
+    c.rect(x - 4, y - 23 + bob, 8, 2, hair);
+    if (!walking && frame === 2) c.rect(x + 6, y - 29, 2, 5, hair);
+  } else if (side) {
+    c.rect(x - m * 4 - 1, y - 30 + bob, 4, mira ? 10 : 6, hair);
+    const eye = x + m * 4;
+    c.line(
+      eye - 1,
+      y - 28 + bob,
+      eye,
+      y - 28 + bob,
+      !walking && frame === 2 ? P.skinShade : P.ink,
     );
-    c.line(x - 4, y - 29 + bob, x - 4, y - 15, P.blueLight);
+    c.pixel(eye + m, y - 26 + bob, P.skinLight);
+    c.pixel(eye, y - 24 + bob, P.coralLight);
+    c.pixel(eye - 1, y - 23 + bob, P.skinShade);
+  } else {
+    c.rect(x - 6, y - 30 + bob, 2, mira ? 10 : 6, hair);
+    c.rect(x + 5, y - 30 + bob, 2, mira ? 10 : 5, hair);
+    const eyes = !walking && frame === 2 ? P.skinShade : P.ink;
+    c.rect(x - 3, y - 28 + bob, 2, walking || frame !== 2 ? 2 : 1, eyes);
+    c.rect(x + 2, y - 28 + bob, 2, walking || frame !== 2 ? 2 : 1, eyes);
+    c.pixel(x, y - 25 + bob, P.skinLight);
+    c.pixel(x - 4, y - 25 + bob, P.coralLight);
+    c.pixel(x + 4, y - 25 + bob, P.coralLight);
+    c.line(x, y - 23 + bob, x + 1, y - 23 + bob, P.skinShade);
   }
-  if (isTomas && !back) {
-    c.line(x - 3, y - 46 + bob, x + 4, y - 46 + bob, P.hairDark);
-    c.rect(x - 5, y - 31 + bob, 11, 15, P.blueDark);
-    c.line(x - 5, y - 31 + bob, x + 5, y - 31 + bob, P.woodLight);
+  if (ellis) {
+    c.rect(x - 8, y - 33 + bob, 16, 3, P.blueDark);
+    c.rect(x - 6, y - 37 + bob, 12, 5, P.blue);
+    c.rect(x - 1, y - 35 + bob, 3, 2, P.gold);
   }
-  if (isEllis) {
-    c.rect(x - 8, y - 58 + bob, 17, 4, P.blueDark);
-    c.rect(x - 6, y - 62 + bob, 12, 5, P.blue);
-    c.rect(x - 2, y - 61 + bob, 5, 2, P.gold);
+  if (mira) {
+    c.line(x - 5, y - 19 + bob, x + 6, y - 9 + bob, P.woodDark);
+    c.rect(x + 5, y - 11 + bob, 5, 6, P.blueDark);
+    c.rect(x + 5, y - 11 + bob, 5, 2, P.blue);
+    c.pixel(x + 7, y - 8 + bob, P.gold);
+  }
+  if (nessa) {
+    c.rect(x - 6, y - 31 + bob, 12, 2, P.gold);
+    c.ellipse(x - 6, y - 32 + bob, 3, 3, P.hairDark);
+  }
+  if (tomas && !back) {
+    c.line(x - 2, y - 23 + bob, x + 3, y - 23 + bob, P.hairDark);
+    c.rect(x - 4, y - 12 + bob, 9, 6, P.blueDark);
   }
   return c;
 }
-// Dedicated hands-together rod grip, feet stay planted on the shared anchor.
 export function fishing(dir, frame) {
   const c = character("rowan", dir, 0, false),
     left = dir === "w" || dir === "n",
-    hand = left ? 16 : 32;
-  c.line(24, 29, hand, 37, P.cream, 4);
-  c.line(24, 33, hand, 37, P.teal, 2);
-  c.rect(hand - 2, 35, 5, 4, P.skin);
-  c.line(hand, 38, hand + (left ? -10 : 10), 21 - frame, P.woodDark, 2);
-  c.pixel(hand + (left ? -10 : 10), 21 - frame, P.gold);
+    hand = left ? 17 : 31;
+  c.line(24, 47, hand, 52, P.cream, 3);
+  c.rect(hand - 1, 51, 3, 3, P.skin);
+  c.line(hand, 53, hand + (left ? -9 : 9), 35 - frame, P.woodDark);
+  c.pixel(hand + (left ? -9 : 9), 35 - frame, P.gold);
   return c;
 }
 export function seated(name, dir, frame) {
-  const original = character(name, dir, frame, false),
+  const src = character(name, dir, frame, false),
     c = new PixelCanvas(48, 72);
-  c.ellipse(25, 65, 10, 3, rgba(P.deep, 72));
-  for (let y = 0; y < 44; y++)
+  c.ellipse(26, 65, 8, 2, rgba(P.deep, 72));
+  for (let y = 20; y < 56; y++)
     for (let x = 0; x < 48; x++) {
-      const a = original.get(x, y);
-      if (a[3] === 255) c.pixel(x, y + 12, a);
+      const a = src.get(x, y);
+      if (a[3] === 255) c.pixel(x, y + 4, a);
     }
-  c.rect(18, 53, 14, 6, name === "mira" ? P.coral : P.blueDark);
-  c.rect(17, 57, 6, 5, P.blueDark);
-  c.rect(28, 57, 6, 5, P.ink);
-  c.rect(15, 61, 9, 3, P.woodDark);
-  c.rect(28, 61, 9, 3, P.woodDark);
+  c.rect(18, 58, 6, 4, P.blueDark);
+  c.rect(26, 58, 6, 4, P.ink);
+  c.rect(17, 62, 7, 2, P.woodDark);
+  c.rect(26, 62, 7, 2, P.woodDark);
   if (name === "mira" && dir !== "n") {
     c.poly(
       [
-        [18, 52],
-        [31, 52],
-        [34, 58],
-        [20, 58],
+        [19, 54],
+        [29, 54],
+        [32, 58],
+        [21, 58],
       ],
       P.cream,
       P.sandShade,
     );
-    c.line(23, 54, 29, 55, P.blue);
-    c.line(17, 51 + frame, 27, 55, P.woodDark);
+    c.line(22, 55, 28, 56, P.blue);
+    c.line(18, 53 + frame, 26, 55, P.woodDark);
   }
   return c;
 }
@@ -641,9 +571,85 @@ export function tree(frame = 0) {
   }
   return c;
 }
+// Compact coastal species share trunk/foot anchors with the original broadleaf.
+export function coastalTree(species, frame = 0) {
+  const c = new PixelCanvas(96, 128),
+    sway = frame;
+  c.ellipse(54, 115, 31, 8, rgba(P.deep, 72));
+  c.rect(44, 72, 10, 42, P.woodDark);
+  c.rect(46, 74, 4, 38, P.woodLight);
+  if (species === "pine") {
+    for (const [cy, width] of [
+      [79, 31],
+      [58, 25],
+      [39, 18],
+    ]) {
+      c.poly(
+        [
+          [48 + sway, cy - 32],
+          [48 + width + sway, cy + 12],
+          [48 - width + sway, cy + 12],
+        ],
+        P.leafDark,
+        P.woodDark,
+      );
+      c.poly(
+        [
+          [48 + sway, cy - 31],
+          [48 + sway, cy + 9],
+          [48 - width + sway, cy + 10],
+        ],
+        P.leaf,
+      );
+      c.line(48 + sway, cy - 29, 34 + sway, cy + 2, P.grassLight);
+      c.line(26 + sway, cy + 10, 45 + sway, cy + 10, P.leafDark);
+    }
+  } else {
+    for (const [x, y, r] of [
+      [31, 58, 21],
+      [63, 58, 24],
+      [47, 36, 24],
+      [45, 69, 23],
+    ]) {
+      c.ellipse(x + sway, y, r, r * 0.84, P.leafDark);
+      c.ellipse(x - 4 + sway, y - 6, r - 3, r * 0.7, P.leaf);
+      for (let j = 0; j < 9; j++) {
+        const xx = x - r * 0.65 + noise(j, x, SEED) * r * 1.3 + sway,
+          yy = y - r * 0.5 + noise(j, y, SEED + 2) * r;
+        c.ellipse(xx, yy, 3, 2, j % 3 ? P.coralLight : P.cream);
+        c.pixel(xx - 1, yy - 1, P.cream);
+      }
+    }
+  }
+  return c;
+}
 export function prop(kind) {
   const c = new PixelCanvas(64, 80);
   c.ellipse(36, 68, 22, 6, rgba(P.deep, 72));
+  if (kind === "driftwood") {
+    c.poly(
+      [
+        [6, 59],
+        [43, 47],
+        [57, 53],
+        [20, 67],
+      ],
+      P.woodDark,
+    );
+    c.poly(
+      [
+        [8, 58],
+        [43, 48],
+        [55, 52],
+        [20, 63],
+      ],
+      P.woodLight,
+    );
+    c.line(16, 58, 45, 51, P.sandShade, 2);
+    c.line(21, 61, 49, 53, P.cream);
+    c.line(32, 52, 34, 42, P.woodLight, 3);
+    c.line(34, 44, 43, 41, P.woodLight, 2);
+  }
   if (kind === "tidepool") {
     c.ellipse(32, 65, 27, 10, P.blueDark);
     c.ellipse(31, 63, 24, 8, P.wallShade);
@@ -1152,30 +1158,30 @@ export function fish(species, frame = 0) {
 }
 export function youngRowan() {
   const c = new PixelCanvas(32, 48);
-  c.ellipse(17, 43, 9, 3, rgba(P.deep, 72));
-  c.rect(12, 33, 5, 9, P.blueDark);
-  c.rect(19, 33, 4, 9, P.ink);
-  c.rect(11, 41, 7, 3, P.woodDark);
-  c.rect(19, 41, 7, 3, P.woodDark);
-  poly(
-    c,
+  c.ellipse(18, 44, 6, 2, rgba(P.deep, 72));
+  c.rect(12, 37, 4, 5, P.blueDark);
+  c.rect(18, 37, 4, 5, P.ink);
+  c.rect(11, 42, 6, 2, P.woodDark);
+  c.rect(18, 42, 6, 2, P.woodDark);
+  c.poly(
     [
-      [11, 22],
-      [21, 22],
-      [24, 35],
-      [10, 35],
+      [12, 29],
+      [21, 29],
+      [23, 38],
+      [11, 38],
     ],
-    "blue",
-    "blueDark",
+    P.blue,
+    P.blueDark,
   );
-  c.rect(8, 24, 4, 12, P.skin);
-  c.rect(22, 24, 4, 12, P.skin);
-  c.rect(13, 18, 7, 6, P.skin);
-  c.ellipse(16, 15, 7, 8, P.skin);
-  c.rect(10, 8, 12, 5, P.hairDark);
-  c.rect(9, 12, 3, 7, P.hairDark);
-  c.pixel(16, 15, P.ink);
-  c.pixel(20, 15, P.ink);
-  c.rect(12, 26, 11, 6, P.sandLight);
+  c.rect(9, 30, 3, 7, P.skin);
+  c.rect(23, 30, 3, 7, P.skin);
+  c.ellipse(17, 24, 6, 6, P.skin);
+  c.rect(12, 18, 11, 4, P.hairDark);
+  c.rect(11, 21, 3, 5, P.hairDark);
+  c.pixel(16, 24, P.ink);
+  c.pixel(20, 24, P.ink);
+  c.pixel(15, 27, P.coralLight);
+  c.pixel(21, 27, P.coralLight);
+  c.rect(13, 32, 10, 4, P.sandLight);
   return c;
 }

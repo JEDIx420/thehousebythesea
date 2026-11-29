@@ -8,3 +8,6 @@ playwright-report/
 dist-pages/
 docs/evidence/p15/**/*-video.webm
 docs/evidence/p15/**/*-audio.webm
+
+docs/evidence/cozy/**/*-video.webm
+docs/evidence/cozy/**/*-audio.webm

@@ -75,13 +75,24 @@ for (const f of m.frames) {
     const hashes = actorHashes.get(key) ?? new Set();
     hashes.add(hash);
     actorHashes.set(key, hashes);
-    for (let y = f.animation === "sit" ? 22 : 10; y < 64; y++) {
+    const rows = [];
+    for (let y = 0; y < 64; y++) {
       let ink = 0;
       for (let x = 8; x < 40; x++)
         if (atlas.data[((f.y + y) * atlas.width + f.x + x) * 4 + 3] === 255)
           ink++;
-      assert.ok(ink > 0, "Detached head/torso/legs row " + y + " in " + f.id);
+      if (ink) rows.push(y);
     }
+    const top = rows[0];
+    assert.ok(
+      top >= 24 && top <= 36,
+      "Compact character height drift: " + f.id,
+    );
+    for (let y = top + 2; y < 64; y++)
+      assert.ok(
+        rows.includes(y),
+        "Detached compact silhouette row " + y + " in " + f.id,
+      );
   }
 }
 for (const [key, hashes] of actorHashes) {

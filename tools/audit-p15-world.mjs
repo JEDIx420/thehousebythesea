@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { createServer } from "vite";
 import { inside } from "../assets/source/surface.mjs";
-const baselineRef = "90693e37ce009c5f44b19ac683c0c017aef0843c";
+const baselineRef = process.argv.find(a=>a.startsWith("--baseline="))?.slice(11) ?? "90693e37ce009c5f44b19ac683c0c017aef0843c";
 const baseline = JSON.parse(
   execFileSync("git", ["show", `${baselineRef}:assets/source/world.json`], {
     encoding: "utf8",
@@ -13,7 +13,7 @@ const baseline = JSON.parse(
 const current = JSON.parse(
   await fs.readFile("assets/source/world.json", "utf8"),
 );
-const output = "docs/evidence/p15";
+const output = process.argv.find(a=>a.startsWith("--output="))?.slice(9) ?? "docs/evidence/p15";
 await fs.mkdir(output, { recursive: true });
 function bounds(m) {
   const p = [
