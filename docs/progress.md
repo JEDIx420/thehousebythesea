@@ -10,6 +10,8 @@ Creator requested continued checkpoints after reporting the first-pier turn/thro
 
 Final default bundle `index-Cqrkjwan.js`; nested `index-BI4ZDbSO.js`. [Play preview](https://jedix420.github.io/thehousebythesea/preview/pixel/?cozy=1), [visible controls](https://jedix420.github.io/thehousebythesea/preview/pixel/?controls=1) must be confirmed after Pages finishes; until then they can serve P1.5. **Local implementation and independent review complete. Hosted checks gate publication; public deployment verification is recorded in the PR review. Creator hands-on review remains required.**
 
+Hostedf591 correction: both Linux runs completed21/22; an old fixed canvas pick at350,350 was covered by the contextual interaction button after laptop layout/font/camera settling. Newjobs and originalvoyage both passed; Pages correctly skipped. Test now chooses a DOM-hit-tested clear point with24pxcontrolmargin, still normalclick/noUIhiding/noforce/no budget increase. Independent source review and three focused repetitions PASS19s. [Failure and correction evidence](evidence/cozy/README.md#hosted-ci-correction-after-f591e4c); runtime game/art bytes unchanged. Final hosted rerun/public result recorded in PR review.
+
 Historical progress entries below are retained.
 
 ## P1.5 — WAITING FOR CREATOR PLAYTEST, 28 November 2026

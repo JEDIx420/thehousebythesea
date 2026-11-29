@@ -126,7 +126,41 @@ test("title credits return, native keyboard menus, settings, picking and laptop 
     page.getByRole("heading", { name: "Notes from the sea", exact: true }),
   ).toBeVisible();
   await page.keyboard.press("Escape");
-  await page.locator("canvas").click({ position: { x: 350, y: 350 } });
+  // Pick an actual unobstructed world point. The contextual interaction button
+  // can legitimately cover the old fixed pixel after viewport/camera/font settling.
+  const canvas = page.locator("canvas");
+  const clearPoint = await canvas.evaluate((element) => {
+    const bounds = element.getBoundingClientRect();
+    const controls = [
+      ...document.querySelectorAll("#ui button,#ui input,#ui a"),
+    ]
+      .map((node) => node.getBoundingClientRect())
+      .filter((b) => b.width > 0 && b.height > 0);
+    for (const [u, v] of [
+      [0.8, 0.65],
+      [0.15, 0.65],
+      [0.8, 0.35],
+      [0.15, 0.35],
+      [0.5, 0.8],
+    ]) {
+      const x = bounds.left + bounds.width * u,
+        y = bounds.top + bounds.height * v;
+      if (
+        document.elementFromPoint(x, y) === element &&
+        controls.every(
+          (b) =>
+            x < b.left - 24 ||
+            x > b.right + 24 ||
+            y < b.top - 24 ||
+            y > b.bottom + 24,
+        )
+      )
+        return { x: bounds.width * u, y: bounds.height * v };
+    }
+    return null;
+  });
+  expect(clearPoint, "A real exposed canvas point is available").not.toBeNull();
+  await canvas.click({ position: clearPoint! });
   const pick = await page.evaluate(
     () => (window as any).voyage.getMetrics().lastPick,
   );
